@@ -1,6 +1,230 @@
 [
   {
     "source": "kstartup",
+    "id": "kstartup-179941",
+    "name": "2027년 창업중심대학 신규 주관기관 모집공고",
+    "summary": "대학·청년·지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 다음과 같이 모집합니다.",
+    "dept": "중소벤처기업부",
+    "ministry": "공공기관",
+    "apply_start": "20261202",
+    "apply_end": "20261223",
+    "apply_type": "",
+    "apply_detail": "https://www.k-startup.go.kr/web/contents/webPMSBizUnvs.do?returnUrl=/screen/BMO0101M01?pbancId=0691401",
+    "support_type": "사업화",
+    "target_summary": "창업 대학 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+    "amount_summary": "대학·청년·지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 다음과 같이 모집합니다.",
+    "support_detail": "대학·청년·지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 다음과 같이 모집합니다.",
+    "categories": "창업지원 K-Startup 사업화 전국",
+    "life_cycle": "청년 창업",
+    "contact": "중소벤처기업부",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941",
+    "online_apply_url": "https://www.k-startup.go.kr/web/contents/webPMSBizUnvs.do?returnUrl=/screen/BMO0101M01?pbancId=0691401",
+    "conditions": [
+      {
+        "target_detail": "모집공고문에 따른 신청자격 및 요건을 충족하는 대학\r\n * 자세한 사항은 모집공고문 참조",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
+    "id": "kstartup-179939",
+    "name": "인천스타트업파크 부스트 스타트업 MWC 2027 참가기업 모집공고",
+    "summary": "MWC 2027 참가를 희망하는 인천 스타트업을 모집합니다. 현지 투자자 및 글로벌 파트너와의 비즈니스 기회를 희망하는 인천 소재 스타트업의 많은 관심과 적극적인 신청 바랍니다.",
+    "dept": "(재)인천테크노파크",
+    "ministry": "공공기관",
+    "apply_start": "20261201",
+    "apply_end": "20261221",
+    "apply_type": "",
+    "apply_detail": "https://www.startuppark.kr/main/business/view.do?sq=428&TP=modify&search=",
+    "support_type": "글로벌",
+    "target_summary": "창업 일반기업 7년미만,10년미만",
+    "amount_summary": "MWC 2027 참가를 희망하는 인천 스타트업을 모집합니다. 현지 투자자 및 글로벌 파트너와의 비즈니스 기회를 희망하는 인천 소재 스타트업의 많은 관심과 적극적인 신청 바랍니다.",
+    "support_detail": "MWC 2027 참가를 희망하는 인천 스타트업을 모집합니다. 현지 투자자 및 글로벌 파트너와의 비즈니스 기회를 희망하는 인천 소재 스타트업의 많은 관심과 적극적인 신청 바랍니다.",
+    "categories": "창업지원 K-Startup 글로벌 인천",
+    "life_cycle": "청년 창업",
+    "contact": "(재)인천테크노파크",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179939",
+    "online_apply_url": "https://www.startuppark.kr/main/business/view.do?sq=428&TP=modify&search=",
+    "conditions": [
+      {
+        "target_detail": "○  글로벌 진출역량과 의사가 있고, 상용화 가능한 제품이나 서비스를 보유하고 있는 4차산업·바이오융합 분야의 스타트업\r\n       ※ 출장자 중 최소 1인 이상 영어 능통자를 보유하여야 함\r\n○  공고 마감일을 기준으로 창업 7년 이내 인천 본사/공장/연구소 기업\r\n       (중소기업창업 지원법에 의거 신산업 창업 분야는 10년까지 신청 가능)",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
+    "id": "kstartup-179938",
+    "name": "2026년 한라대학교 창업보육센터 12월 신규입주기업 모집 공고",
+    "summary": "한라대학교 창업보육센터 신규 입주기업 모집을 아래와 같이 공고하오니 많은 신청 바랍니다.",
+    "dept": "한라대학교 창업보육센터",
+    "ministry": "교육기관",
+    "apply_start": "20261201",
+    "apply_end": "20261231",
+    "apply_type": "",
+    "apply_detail": "bic@halla.ac.kr",
+    "support_type": "시설ㆍ공간ㆍ보육",
+    "target_summary": "창업 대학생,일반인,일반기업,1인 창조기업 7년미만",
+    "amount_summary": "한라대학교 창업보육센터 신규 입주기업 모집을 아래와 같이 공고하오니 많은 신청 바랍니다.",
+    "support_detail": "한라대학교 창업보육센터 신규 입주기업 모집을 아래와 같이 공고하오니 많은 신청 바랍니다.",
+    "categories": "창업지원 K-Startup 시설ㆍ공간ㆍ보육 강원",
+    "life_cycle": "청년 창업",
+    "contact": "한라대학교 창업보육센터",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179938",
+    "online_apply_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179938",
+    "conditions": [
+      {
+        "target_detail": "신기술 및 아이디어를 가진 예비창업자 또는 창업한지 7년 미만 창업자(개인 또는 법인사업자)\r\n※ 예비창업자인 경우 입주 후 3개월 이내 사업자등록 가능한 자\r\n※ 기 창업자인 경우 입주 후 1개월 이내 주사업장(본사) 이전 가능 기업, 기업부설연구소 이전 가능 기업, 연구개발부서 이전 가능 기업\r\n※ 창조경제혁신센터, 청년창업사관학교 졸업기업 우대",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
+    "id": "kstartup-179937",
+    "name": "기술기반 성장유망기업 발굴 및 정부지원사업 연계 참여기업 모집",
+    "summary": "혁신기술경영인증지원센터는 기술 경쟁력과 성장 잠재력을 갖춘 중소기업을 발굴하고, 기업별 성장전략 수립과 정부지원사업 연계를 지원하기 위해 참여기업을 모집합니다. \r\n선정기업에는 기술사업화, 정부지원사업 참여, 투자유치 준비에 필요한 맞춤형 자문을 제공합니다. \r\n또한 국내 등록특허 보유기업 중 특허의 사업화 가능성과 투자연계 적합성을 검토해 정부지원사업 참여 연계 기업을 발굴합니다.",
+    "dept": "(주)엠비즈플래닛 산하 혁신기술경영인증지원센터",
+    "ministry": "민간",
+    "apply_start": "20261203",
+    "apply_end": "20261231",
+    "apply_type": "",
+    "apply_detail": "\thttps://m.site.naver.com/2jILD",
+    "support_type": "사업화",
+    "target_summary": "창업 일반기업,1인 창조기업 1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+    "amount_summary": "혁신기술경영인증지원센터는 기술 경쟁력과 성장 잠재력을 갖춘 중소기업을 발굴하고, 기업별 성장전략 수립과 정부지원사업 연계를 지원하기 위해 참여기업을 모집합니다. \r\n선정기업에는 기술사업화, 정부지원사업 참여, 투자유치 준비에 필요한 맞춤형 자문을 제공합니다. \r\n또한 국내 등록특허 보유기업 중 특허의 사업화 가능성과 투자연계 적합성을 검토해 정부지원사업 참여 연계 기업을 발굴합니다.",
+    "support_detail": "혁신기술경영인증지원센터는 기술 경쟁력과 성장 잠재력을 갖춘 중소기업을 발굴하고, 기업별 성장전략 수립과 정부지원사업 연계를 지원하기 위해 참여기업을 모집합니다. \r\n선정기업에는 기술사업화, 정부지원사업 참여, 투자유치 준비에 필요한 맞춤형 자문을 제공합니다. \r\n또한 국내 등록특허 보유기업 중 특허의 사업화 가능성과 투자연계 적합성을 검토해 정부지원사업 참여 연계 기업을 발굴합니다.",
+    "categories": "창업지원 K-Startup 사업화 전국",
+    "life_cycle": "청년 창업",
+    "contact": "(주)엠비즈플래닛 산하 혁신기술경영인증지원센터",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179937",
+    "online_apply_url": "\thttps://m.site.naver.com/2jILD",
+    "conditions": [
+      {
+        "target_detail": "다음 중 하나 이상에 해당하는 스타트업 및 중소기업\r\n\r\n• 벤처기업확인 · 이노비즈 · 메인비즈 인증 중 1개 이상 보유한 중소기업\r\n• 국내 특허 등록 1건 이상 보유한 중소기업",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
+    "id": "kstartup-179936",
+    "name": "1인기업 & 예비·초기창업자 환영! 강동50+센터 공유사무실 입주자 모집(~26.12.8.(화))",
+    "summary": "강동50플러스센터는 사회적 가치를 기반으로 한 중장년 세대의 창업, 창직, 단체설립을 지원하고자 「강동50플러스센터 공유사무실 입주자 신규모집」을 다음과 같이 진행하니 많은 참여 바랍니다.\r\n\r\n1. 공 고 명: 2027년 강동50플러스센터 공유사무실 입주자 신규모집\r\n2. 신청기간: 2026. 11. 27.(금) ~ 12. 8.(화) 18:00\r\n3. 모집규모: 총 6개 기업(지정석 2, 자유석 3, 미디어실 1)\r\n4. 신청방법: 신청서 작성하여 기한 내 센터 공용메일 제출(gdc@50center.or.kr)\r\n\r\n※ 자세한 사항은 붙임의 공고문을 반드시 확인하여 주시기 바랍니다.",
+    "dept": "강동50플러스센터",
+    "ministry": "공공기관",
+    "apply_start": "20261127",
+    "apply_end": "20261208",
+    "apply_type": "",
+    "apply_detail": "gdc@50center.or.kr",
+    "support_type": "시설ㆍ공간ㆍ보육",
+    "target_summary": "창업 일반인,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+    "amount_summary": "강동50플러스센터는 사회적 가치를 기반으로 한 중장년 세대의 창업, 창직, 단체설립을 지원하고자 「강동50플러스센터 공유사무실 입주자 신규모집」을 다음과 같이 진행하니 많은 참여 바랍니다.\r\n\r\n1. 공 고 명: 2027년 강동50플러스센터 공유사무실 입주자 신규모집\r\n2. 신청기간: 2026. 11. 27.(금) ~ 12. 8.(화) 18:00\r\n3. 모집규모: 총 6개 기업(지정석 2, 자유석 3, 미디어실 1)\r\n4. 신청방법: 신청서 작성하여 기한 내 센터 공용메일 제출(gdc@50center.or.kr)\r\n\r\n※ 자세한 사항은 붙임의 공고문을 반드시 확인하여 주시기 바랍니다.",
+    "support_detail": "강동50플러스센터는 사회적 가치를 기반으로 한 중장년 세대의 창업, 창직, 단체설립을 지원하고자 「강동50플러스센터 공유사무실 입주자 신규모집」을 다음과 같이 진행하니 많은 참여 바랍니다.\r\n\r\n1. 공 고 명: 2027년 강동50플러스센터 공유사무실 입주자 신규모집\r\n2. 신청기간: 2026. 11. 27.(금) ~ 12. 8.(화) 18:00\r\n3. 모집규모: 총 6개 기업(지정석 2, 자유석 3, 미디어실 1)\r\n4. 신청방법: 신청서 작성하여 기한 내 센터 공용메일 제출(gdc@50center.or.kr)\r\n\r\n※ 자세한 사항은 붙임의 공고문을 반드시 확인하여 주시기 바랍니다.",
+    "categories": "창업지원 K-Startup 시설ㆍ공간ㆍ보육 서울",
+    "life_cycle": "청년 창업",
+    "contact": "강동50플러스센터",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179936",
+    "online_apply_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179936",
+    "conditions": [
+      {
+        "target_detail": "ㆍ기본요건: 모집공고일 기준 대표자가 40~64세인 서울시 거주자 또는 사업자등록증 상 주소지가 서울시인 예비·초기창업자 및 단체\r\n  (※ 강동구민 우선선발)\r\n ※ 단체의 경우 구성원의 50% 이상이 40~64세 서울시 거주자로 구성되어야 함 (단, 구성원 수는 5인을 넘을 수 없음)",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
+    "id": "kstartup-179935",
+    "name": "2026 예비창업패키지 INU 창업준비 아카데미(2기) 교육생 모집공고",
+    "summary": "인천대학교 창업지원단은 우수한 예비창업자를 발굴하기 위해 창업역량을 강화하고 고도화된 아이템 개발 및 비즈니스모델 전략 수립을 위하여 『INU 창업준비 아카데미(2기)』 창업교육을 실시하오니, 많은 관심과 참여 바랍니다.",
+    "dept": "국립대학법인 인천대학교",
+    "ministry": "공공기관",
+    "apply_start": "20261208",
+    "apply_end": "20261227",
+    "apply_type": "",
+    "apply_detail": "prestartup@inu.ac.kr",
+    "support_type": "사업화",
+    "target_summary": "창업 청소년,대학생,일반인 예비창업자",
+    "amount_summary": "인천대학교 창업지원단은 우수한 예비창업자를 발굴하기 위해 창업역량을 강화하고 고도화된 아이템 개발 및 비즈니스모델 전략 수립을 위하여 『INU 창업준비 아카데미(2기)』 창업교육을 실시하오니, 많은 관심과 참여 바랍니다.",
+    "support_detail": "인천대학교 창업지원단은 우수한 예비창업자를 발굴하기 위해 창업역량을 강화하고 고도화된 아이템 개발 및 비즈니스모델 전략 수립을 위하여 『INU 창업준비 아카데미(2기)』 창업교육을 실시하오니, 많은 관심과 참여 바랍니다.",
+    "categories": "창업지원 K-Startup 사업화 인천",
+    "life_cycle": "청년 창업",
+    "contact": "국립대학법인 인천대학교",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179935",
+    "online_apply_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179935",
+    "conditions": [
+      {
+        "target_detail": "창업을 준비하는 경인권(경기도, 인천) 예비창업자\r\n- 공고일 기준 신청자 명의의 사업자 등록(개인, 법인)이 없는 자\r\n- 공고일로부터 최근 3년간 폐업한 경험이 있을 경우, 영위한 업종과 이종업종의 아이디어일 경우\r\n- 폐업한 업종과 동종업종일 경우, 폐업 후 3년이 초과한 자",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
+    "id": "kstartup-179934",
+    "name": "[코칭데이] 현직 엔지니어가 직접 검토하는 하드웨어 설계·금형·양산 1:1 무료 상담",
+    "summary": "인탑스 주식회사는 모바일, 자동차, 가전, 의료기기, 로봇 등 다양한 분야의 부품과 완제품을 제조하는 글로벌 전문 기업입니다.\r\n\r\n풍부한 CMF 경험을 바탕으로 플라스틱 사출, 금속 표면처리, 패브릭 및 복합 소재 활용, 초경도·박막 코팅 등 다양한 기술을 제공하여 고객이 창의적인 제품을 디자인하고 생산할 수 있도록 지원합니다. 삼성전자, 현대차그룹, 베어로보틱스, KT 등 국내외 주요 기업과 협력해 온 45년 경력의 제조 파트너로 디자인부터 설계, 양산까지 이어지는 원스톱 제조 시스템을 갖추고 있습니다.\r\n\r\n인탑스가 운영하는 '페이퍼프로그램’은 하드웨어 스타트업의 아이디어가 성공적인 제품으로 양산될 수 있도록 돕는 제조사 주도 성장 파트너입니다.\r\n\r\n반세기 가까이 축적된 인탑스의 제조 노하우와 현직 전문가의 밀착 멘토링을 통해 기획부터 양산까지 완벽한 제품화를 지원합니다.\r\n\r\n페이퍼프로그램에서 현직 전문가와 함께하는 '코칭데이'를 개최합니다.\r\n\r\n수많은 컨설팅 경험을 통해 축적된 인사이트로 개별 제품을 정확히 진단하며, 단순한 양산 검토를 넘어 비즈니스 스케일업까지 아우르는 밀착 멘토링을 통해 스타트업의 막막한 제조 고민을 해결해 드립니다.",
+    "dept": "인탑스 주식회사 ",
+    "ministry": "민간",
+    "apply_start": "20261201",
+    "apply_end": "20261220",
+    "apply_type": "",
+    "apply_detail": "https://paper-program.com/program-coachingday?utm_source=startupsite&utm_medium=kstartup&utm_campaign=coaching2612",
+    "support_type": "멘토링ㆍ컨설팅ㆍ교육",
+    "target_summary": "창업 일반인,대학,연구기관,일반기업,1인 창조기업 1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+    "amount_summary": "인탑스 주식회사는 모바일, 자동차, 가전, 의료기기, 로봇 등 다양한 분야의 부품과 완제품을 제조하는 글로벌 전문 기업입니다.\r\n\r\n풍부한 CMF 경험을 바탕으로 플라스틱 사출, 금속 표면처리, 패브릭 및 복합 소재 활용, 초경도·박막 코팅 등 다양한 기술을 제공하여 고객이 창의적인 제품을 디자인하고 생산할 수 있도록 지원합니다. 삼성전자, 현대차그룹, 베어로보틱스, KT 등 국내외 주요 기업과 협력해 온 45년 경력의 제조 파트너로 디자인부터 설계, 양산까지 이어지는 원스톱 제조 시스템을 갖추고 있습니다.\r\n\r\n인탑스가 운영하는 '페이퍼프로그램’은 하드웨어 스타트업의 아이디어가 성공적인 제품으로 양산될 수 있도록 돕는 제조사 주도 성장 파트너입니다.\r\n\r\n반세기 가까이 축적된 인탑스의 제조 노하우와 현직 전문가의 밀착 멘토링을 통해 기획부터 양산까지 완벽한 제품화를 지원합니다.\r\n\r\n페이퍼프로그램에서 현직 전문가와 함께하는 '코칭데이'를 개최합니다.\r\n\r\n수많은 컨설팅 경험을 통해 축적된 인사이트로 개별 제품을 정확히 진단하며, 단순한 양산 검토를 넘어 비즈니스 스케일업까지 아우르는 밀착 멘토링을 통해 스타트업의 막막한 제조 고민을 해결해 드립니다.",
+    "support_detail": "인탑스 주식회사는 모바일, 자동차, 가전, 의료기기, 로봇 등 다양한 분야의 부품과 완제품을 제조하는 글로벌 전문 기업입니다.\r\n\r\n풍부한 CMF 경험을 바탕으로 플라스틱 사출, 금속 표면처리, 패브릭 및 복합 소재 활용, 초경도·박막 코팅 등 다양한 기술을 제공하여 고객이 창의적인 제품을 디자인하고 생산할 수 있도록 지원합니다. 삼성전자, 현대차그룹, 베어로보틱스, KT 등 국내외 주요 기업과 협력해 온 45년 경력의 제조 파트너로 디자인부터 설계, 양산까지 이어지는 원스톱 제조 시스템을 갖추고 있습니다.\r\n\r\n인탑스가 운영하는 '페이퍼프로그램’은 하드웨어 스타트업의 아이디어가 성공적인 제품으로 양산될 수 있도록 돕는 제조사 주도 성장 파트너입니다.\r\n\r\n반세기 가까이 축적된 인탑스의 제조 노하우와 현직 전문가의 밀착 멘토링을 통해 기획부터 양산까지 완벽한 제품화를 지원합니다.\r\n\r\n페이퍼프로그램에서 현직 전문가와 함께하는 '코칭데이'를 개최합니다.\r\n\r\n수많은 컨설팅 경험을 통해 축적된 인사이트로 개별 제품을 정확히 진단하며, 단순한 양산 검토를 넘어 비즈니스 스케일업까지 아우르는 밀착 멘토링을 통해 스타트업의 막막한 제조 고민을 해결해 드립니다.",
+    "categories": "창업지원 K-Startup 멘토링ㆍ컨설팅ㆍ교육 전국",
+    "life_cycle": "청년 창업",
+    "contact": "인탑스 주식회사 ",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179934",
+    "online_apply_url": "https://paper-program.com/program-coachingday?utm_source=startupsite&utm_medium=kstartup&utm_campaign=coaching2612",
+    "conditions": [
+      {
+        "target_detail": "국내외 중소벤처기업 , 제품 관련 제조 컨설팅이 필요한 전 분야 스타트업",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
+    "id": "kstartup-179933",
+    "name": "2026년 12월 초기 창업기업 대상 벤처기업 인증 행정자문&전략 수립 기업모집",
+    "summary": "혁신적인 기술과 아이디어를 보유한 초기 창업기업이 한 단계 더 성장할 수 있도록, 기업 진단과 맞춤형 벤처인증 자문을 지원하는 본 사업을 다음과 같이 안내드립니다.\r\n참여를 희망하시는 기업 대표님께서는 아래 내용을 확인하신 후, 기한 내 신청해 주시기 바랍니다.",
+    "dept": "박준범행정사사무소",
+    "ministry": "민간",
+    "apply_start": "20261201",
+    "apply_end": "20261231",
+    "apply_type": "",
+    "apply_detail": "https://forms.gle/niqibDocw19AzGfF6",
+    "support_type": "멘토링ㆍ컨설팅ㆍ교육",
+    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+    "amount_summary": "혁신적인 기술과 아이디어를 보유한 초기 창업기업이 한 단계 더 성장할 수 있도록, 기업 진단과 맞춤형 벤처인증 자문을 지원하는 본 사업을 다음과 같이 안내드립니다.\r\n참여를 희망하시는 기업 대표님께서는 아래 내용을 확인하신 후, 기한 내 신청해 주시기 바랍니다.",
+    "support_detail": "혁신적인 기술과 아이디어를 보유한 초기 창업기업이 한 단계 더 성장할 수 있도록, 기업 진단과 맞춤형 벤처인증 자문을 지원하는 본 사업을 다음과 같이 안내드립니다.\r\n참여를 희망하시는 기업 대표님께서는 아래 내용을 확인하신 후, 기한 내 신청해 주시기 바랍니다.",
+    "categories": "창업지원 K-Startup 멘토링ㆍ컨설팅ㆍ교육 전국",
+    "life_cycle": "청년 창업",
+    "contact": "박준범행정사사무소",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179933",
+    "online_apply_url": "https://forms.gle/niqibDocw19AzGfF6",
+    "conditions": [
+      {
+        "target_detail": "- 중소기업\r\n- 벤처기업 인증을 준비 중이거나, 재도전이 필요한 기업 (신규 신청, 탈락 후 재신청, 유형 변경 등 포함)\r\n- 투자유치, 정책자금, 기술보증, 정부 R&D 연계를 희망하는 기업\r\n- 기업가치 제고 및 사업 구조 고도화가 필요한 기업",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
     "id": "kstartup-179932",
     "name": "고려대기술지주(주) 판교인큐베이팅센터 입주기업 모집공고",
     "summary": "고려대학교기술지주는 판교지역에 신규 보육공간을 확보하고, 우수 기업의 입주 및 성장을 지원하고자 입주기업을 모집합니다.\r\n입주기업에는 공간 제공과 더불어 창업·사업화·투자연계 등 고려대학교기술지주의 보육 역량을 활용한 성장 지원이 제공될 예정이오니, 관심 있는 기업의 많은 신청 바랍니다.\r\n",
@@ -22,6 +246,146 @@
     "conditions": [
       {
         "target_detail": "공고일 기준 사업자등록이 되어 있는 개인사업자 또는 법인사업자\r\n- 우대사항 : 법인설립 7년 이내 창업자 / TIPS(민간투자주도형 기술창업지원사업) 선정 기업",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
+    "id": "kstartup-179930",
+    "name": "충북대학교 『글로벌(G)테크벤처센터(BI) 』 입주기업 모집",
+    "summary": "국립거점대학 충북대학교와 충북중소벤처기업청에서는 지역 유망 중소․벤처기업의 발굴 육성을 통해 지역경제 활성화 기여 및 고용창출을 선도하기 위하여 글로벌테크벤처센터(POST-BI)에 입주 할, 우수한 기술력과 사업 역량을 가진 유망 벤처기업 및 신기술 창업자를 아래와 같이 모집 공고합니다",
+    "dept": "충북대학교 글로벌(G)테크벤처센터",
+    "ministry": "교육기관",
+    "apply_start": "20261201",
+    "apply_end": "20261231",
+    "apply_type": "",
+    "apply_detail": "https://cb-postbi.cbnu.ac.kr/community_06_06",
+    "support_type": "시설ㆍ공간ㆍ보육",
+    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만",
+    "amount_summary": "국립거점대학 충북대학교와 충북중소벤처기업청에서는 지역 유망 중소․벤처기업의 발굴 육성을 통해 지역경제 활성화 기여 및 고용창출을 선도하기 위하여 글로벌테크벤처센터(POST-BI)에 입주 할, 우수한 기술력과 사업 역량을 가진 유망 벤처기업 및 신기술 창업자를 아래와 같이 모집 공고합니다",
+    "support_detail": "국립거점대학 충북대학교와 충북중소벤처기업청에서는 지역 유망 중소․벤처기업의 발굴 육성을 통해 지역경제 활성화 기여 및 고용창출을 선도하기 위하여 글로벌테크벤처센터(POST-BI)에 입주 할, 우수한 기술력과 사업 역량을 가진 유망 벤처기업 및 신기술 창업자를 아래와 같이 모집 공고합니다",
+    "categories": "창업지원 K-Startup 시설ㆍ공간ㆍ보육 충북",
+    "life_cycle": "청년 창업",
+    "contact": "충북대학교 글로벌(G)테크벤처센터",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179930",
+    "online_apply_url": "https://cb-postbi.cbnu.ac.kr/community_06_06",
+    "conditions": [
+      {
+        "target_detail": "- 본사 or 연구소 or 지점사업자 or 창업보육센터 졸업기업 입주 가능\r\n- (창업자) 창업 후 7년이 경과 되지 않은 기업(창업일자기준)\r\n- 우대 가점기업 : 여성기업, 사회적기업, 협동조합, 장애인기업, 내일채움공제가입기업, 창조경제혁신센터 및 청년창업사관학교 학생창업기업 등 우대",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
+    "id": "kstartup-179929",
+    "name": "모두의 창업 프로젝트 IR 고도화 패키지 재도전자 모집",
+    "summary": "동국대학교 산학협력단 BMC창업보육센터에서는 「모두의 창업 프로젝트」 재도전자를 대상으로 사업모델 고도화 및 투자유치 역량 강화를 위한 IR 고도화 패키지를 운영합니다. 투자 전문가의 맞춤형 IR 컨설팅부터 IR 피치덱 제작, 발표 코칭 및 모의 데모데이까지 체계적으로 지원하오니 관심 있는 분들의 많은 신청 바랍니다.",
+    "dept": "동국대학교 산학협력단 BMC창업보육센터",
+    "ministry": "교육기관",
+    "apply_start": "20261201",
+    "apply_end": "20261210",
+    "apply_type": "",
+    "apply_detail": "https://forms.gle/4imaZq4hZepyvDVy6",
+    "support_type": "사업화",
+    "target_summary": "창업 청소년,대학생,일반인,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만",
+    "amount_summary": "동국대학교 산학협력단 BMC창업보육센터에서는 「모두의 창업 프로젝트」 재도전자를 대상으로 사업모델 고도화 및 투자유치 역량 강화를 위한 IR 고도화 패키지를 운영합니다. 투자 전문가의 맞춤형 IR 컨설팅부터 IR 피치덱 제작, 발표 코칭 및 모의 데모데이까지 체계적으로 지원하오니 관심 있는 분들의 많은 신청 바랍니다.",
+    "support_detail": "동국대학교 산학협력단 BMC창업보육센터에서는 「모두의 창업 프로젝트」 재도전자를 대상으로 사업모델 고도화 및 투자유치 역량 강화를 위한 IR 고도화 패키지를 운영합니다. 투자 전문가의 맞춤형 IR 컨설팅부터 IR 피치덱 제작, 발표 코칭 및 모의 데모데이까지 체계적으로 지원하오니 관심 있는 분들의 많은 신청 바랍니다.",
+    "categories": "창업지원 K-Startup 사업화 전국",
+    "life_cycle": "청년 창업",
+    "contact": "동국대학교 산학협력단 BMC창업보육센터",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179929",
+    "online_apply_url": "https://forms.gle/4imaZq4hZepyvDVy6",
+    "conditions": [
+      {
+        "target_detail": "「모두의 창업 프로젝트」 재도전자 중 사업모델 고도화 및 IR 역량 강화가 필요한 자 (※ 1·2차 무관)",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
+    "id": "kstartup-179927",
+    "name": "문경시 1인 창조기업 지원센터 입주기업 모집 공고",
+    "summary": " 문경시농업기술센터가 주관하고 문경대학교산학협력단이 참여하여 운영하는 『문경시 1인 창조기업 지원센터』에서는 아래와 같이 신규 입주기업을 모집하오니 창의적인 아이디어를 보유한 (예비)창업자 분들의 많은 신청 바랍니다.",
+    "dept": "문경시1인창조기업지원센터장",
+    "ministry": "교육기관",
+    "apply_start": "20261201",
+    "apply_end": "20261214",
+    "apply_type": "",
+    "apply_detail": "mg1center@daum.net",
+    "support_type": "시설ㆍ공간ㆍ보육",
+    "target_summary": "창업 대학생,일반인,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+    "amount_summary": " 문경시농업기술센터가 주관하고 문경대학교산학협력단이 참여하여 운영하는 『문경시 1인 창조기업 지원센터』에서는 아래와 같이 신규 입주기업을 모집하오니 창의적인 아이디어를 보유한 (예비)창업자 분들의 많은 신청 바랍니다.",
+    "support_detail": " 문경시농업기술센터가 주관하고 문경대학교산학협력단이 참여하여 운영하는 『문경시 1인 창조기업 지원센터』에서는 아래와 같이 신규 입주기업을 모집하오니 창의적인 아이디어를 보유한 (예비)창업자 분들의 많은 신청 바랍니다.",
+    "categories": "창업지원 K-Startup 시설ㆍ공간ㆍ보육 경북",
+    "life_cycle": "청년 창업",
+    "contact": "문경시1인창조기업지원센터장",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179927",
+    "online_apply_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179927",
+    "conditions": [
+      {
+        "target_detail": "입주 후 주 사업장 소재지를 ‘문경시 1인 창조기업 지원센터’로 등록(또는 이전)할 수 있는 자로서, 다음의 기준 중 하나 이상을 충족하는 자 \r\n ◦ 「1인 창조기업 육성에 관한 법률」에 의한 1인 창조기업\r\n ◦  입주 후 6개월 이내에 지원대상 업종으로 창업이 가능한 예비창업자\r\n\r\n<주 사업장 소재지에 관한 예외 규정>\r\n1. 원칙적으로 지사는 입주가 불가능하나, 센터 내 시설을 활용하거나 공동연구를 위해 기업부설연구소 또는 연구개발전담부서(지사)가 입주하는 경우는 본사가 입주한 것으로 간주함\r\n2. 기존 입주기업에 한하여, 공장설립 및 신규고용에 따른 공간확보 등의 사유로 본사 이전이 불가피한 경우, 전담기관(한국창업보육협회)과 협의 후 주소 변경 가능",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
+    "id": "kstartup-179926",
+    "name": "[강남넥스트허브] 2026 강남 넥스트허브 9회차 신규입주기업 모집",
+    "summary": "우수한 기술과 참신한 아이디어를 보유한 창업 초기 기업 및 (예비) 창업자를 대상으로 체계적인 인큐베이팅을 통하여 성장 가능성이 높은 강남형 유니콘 기업으로 육성하고자 신규 입주기업을 아래와 같이 공개 모집하오니 관심 있는 기업의 많은 신청 바랍니다.",
+    "dept": "서울특별시 강남구청",
+    "ministry": "민간",
+    "apply_start": "20261130",
+    "apply_end": "20261213",
+    "apply_type": "",
+    "apply_detail": "https://miniintern.com/event/3409",
+    "support_type": "시설ㆍ공간ㆍ보육",
+    "target_summary": "창업 대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만",
+    "amount_summary": "우수한 기술과 참신한 아이디어를 보유한 창업 초기 기업 및 (예비) 창업자를 대상으로 체계적인 인큐베이팅을 통하여 성장 가능성이 높은 강남형 유니콘 기업으로 육성하고자 신규 입주기업을 아래와 같이 공개 모집하오니 관심 있는 기업의 많은 신청 바랍니다.",
+    "support_detail": "우수한 기술과 참신한 아이디어를 보유한 창업 초기 기업 및 (예비) 창업자를 대상으로 체계적인 인큐베이팅을 통하여 성장 가능성이 높은 강남형 유니콘 기업으로 육성하고자 신규 입주기업을 아래와 같이 공개 모집하오니 관심 있는 기업의 많은 신청 바랍니다.",
+    "categories": "창업지원 K-Startup 시설ㆍ공간ㆍ보육 서울",
+    "life_cycle": "청년 창업",
+    "contact": "서울특별시 강남구청",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179926",
+    "online_apply_url": "https://miniintern.com/event/3409",
+    "conditions": [
+      {
+        "target_detail": "예비창업자 및 7년이내 창업기업",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
+    "id": "kstartup-179925",
+    "name": "2026 벤처확인 인증준비기업 맞춤형 무료 진단 지원사업",
+    "summary": "벤처기업확인인증은 기업의 자금조달, 정부지원사업 참여 시 가점 확보, 세제 혜택 등 다양한 제도적 지원을 받을 수 있는 핵심 인증입니다.\r\n벤처기업확인 맞춤형 진단평가를 통해 기업 경쟁력을 강화하고자 참여를 희망하시는 분은 아래 신청링크로 신청해주시기 바랍니다.\r\n사전진단 및 컨설팅은 무료로 진행되며，선발된 기업에게 개별 안내됩니다．",
+    "dept": "(주)엠비즈플래닛 산하 혁신기술경영인증지원센터",
+    "ministry": "민간",
+    "apply_start": "20261201",
+    "apply_end": "20261231",
+    "apply_type": "",
+    "apply_detail": "https://m.site.naver.com/29ex4",
+    "support_type": "사업화",
+    "target_summary": "창업 일반기업,1인 창조기업 1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+    "amount_summary": "벤처기업확인인증은 기업의 자금조달, 정부지원사업 참여 시 가점 확보, 세제 혜택 등 다양한 제도적 지원을 받을 수 있는 핵심 인증입니다.\r\n벤처기업확인 맞춤형 진단평가를 통해 기업 경쟁력을 강화하고자 참여를 희망하시는 분은 아래 신청링크로 신청해주시기 바랍니다.\r\n사전진단 및 컨설팅은 무료로 진행되며，선발된 기업에게 개별 안내됩니다．",
+    "support_detail": "벤처기업확인인증은 기업의 자금조달, 정부지원사업 참여 시 가점 확보, 세제 혜택 등 다양한 제도적 지원을 받을 수 있는 핵심 인증입니다.\r\n벤처기업확인 맞춤형 진단평가를 통해 기업 경쟁력을 강화하고자 참여를 희망하시는 분은 아래 신청링크로 신청해주시기 바랍니다.\r\n사전진단 및 컨설팅은 무료로 진행되며，선발된 기업에게 개별 안내됩니다．",
+    "categories": "창업지원 K-Startup 사업화 전국",
+    "life_cycle": "청년 창업",
+    "contact": "(주)엠비즈플래닛 산하 혁신기술경영인증지원센터",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179925",
+    "online_apply_url": "https://m.site.naver.com/29ex4",
+    "conditions": [
+      {
+        "target_detail": "- 벤처기업확인 인증을 준비하는 스타트업 및 중소기업\r\n- 벤처확인 신청을 준비하면서, 실질적인 서류 작성 방법과 현장 실사 대응 전략이 필요한 기업\r\n- 정책자금 우대 및 정부 지원사업 참여 시 가점을 받기 위해 벤처 인증을 필요로 하는 기업\r\n- 소득세·법인세 등의 세제 혜택을 고려하여 벤처기업 인증을 추진 중인 기업",
         "exclude": ""
       }
     ],
@@ -477,34 +841,6 @@
   },
   {
     "source": "kstartup",
-    "id": "kstartup-179904",
-    "name": "2026년 시흥 R-AI-S-E 워케이션 참가자 모집",
-    "summary": "시흥에서 업무와 휴식을 병행하며 AI·산학협력 인프라 탐방, 첨단산업 관계자 간 네트워킹, 다양한 로컬 콘텐츠를 경험할 수 있는 워케이션 프로그램을 운영합니다.\r\n\r\n첨단산업 종사자 및 창업가 여러분의 많은 관심과 참여 바랍니다.\r\n",
-    "dept": "조슈아파트너스(주)",
-    "ministry": "민간",
-    "apply_start": "20261126",
-    "apply_end": "20261202",
-    "apply_type": "",
-    "apply_detail": "https://forms.gle/y4sJeXhtvqdtm92e7",
-    "support_type": "행사ㆍ네트워크",
-    "target_summary": "창업 연구기관,일반기업,1인 창조기업 1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-    "amount_summary": "시흥에서 업무와 휴식을 병행하며 AI·산학협력 인프라 탐방, 첨단산업 관계자 간 네트워킹, 다양한 로컬 콘텐츠를 경험할 수 있는 워케이션 프로그램을 운영합니다.\r\n\r\n첨단산업 종사자 및 창업가 여러분의 많은 관심과 참여 바랍니다.\r\n",
-    "support_detail": "시흥에서 업무와 휴식을 병행하며 AI·산학협력 인프라 탐방, 첨단산업 관계자 간 네트워킹, 다양한 로컬 콘텐츠를 경험할 수 있는 워케이션 프로그램을 운영합니다.\r\n\r\n첨단산업 종사자 및 창업가 여러분의 많은 관심과 참여 바랍니다.\r\n",
-    "categories": "창업지원 K-Startup 행사ㆍ네트워크 전국",
-    "life_cycle": "청년 창업",
-    "contact": "조슈아파트너스(주)",
-    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179904",
-    "online_apply_url": "https://forms.gle/y4sJeXhtvqdtm92e7",
-    "conditions": [
-      {
-        "target_detail": "시흥시 외 지역 첨단산업 종사자 및 창업가 20명\r\n\r\n-AI 관련 인증 보유 기업\r\n-AI·로봇 분야 특허권 또는 소프트웨어 저작권 보유 기업\r\n-AI 또는 로봇 관련 정부·지자체 R&D/실증 사업 수행 실적 보유 기업 등\r\n",
-        "exclude": ""
-      }
-    ],
-    "documents": ""
-  },
-  {
-    "source": "kstartup",
     "id": "kstartup-179903",
     "name": "「유니콘 랩(U-Lab) 대구」2026년 3차 입주기업 모집 공고",
     "summary": "대구창조경제혁신센터는 지역 유니콘 스타트업 육성 기반을 추구하고, Fintech, AI, Bigdata, Blockchain 테크 기반의 벤처창업 생태계 조성을 위해, iM뱅크 제2본점 내 「유니콘 랩(U-Lab) 대구」를 설치운영하며, 다음과 같이 입주기업을 모집합니다.",
@@ -785,6 +1121,34 @@
   },
   {
     "source": "kstartup",
+    "id": "kstartup-179888",
+    "name": "2026 AI 솔루션 세미나 - AI 트랜스포메이션 전략",
+    "summary": "AI 기반 서비스 고도화 및 사업화 전략과 업무 프로세스 혁신 방안을 공유하고,\r\n스타트업의 AI 활용 역량 강화를 지원하기 위해「2026 AI 솔루션 세미나」를 개최합니다.\r\n\r\n아울러 세미나에 참여해 주신 기업을 대상으로 AI 전문가와 함께하는 1:1 온라인 기술 컨설팅 참여 기회도 제공할 예정이오니, 많은 관심과 적극적인 참여를 부탁드립니다.\r\n",
+    "dept": "서울창업허브 창동",
+    "ministry": "민간",
+    "apply_start": "20261125",
+    "apply_end": "20261217",
+    "apply_type": "",
+    "apply_detail": "https://www.startup-plus.kr/project/PRJ007735",
+    "support_type": "시설ㆍ공간ㆍ보육",
+    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+    "amount_summary": "AI 기반 서비스 고도화 및 사업화 전략과 업무 프로세스 혁신 방안을 공유하고,\r\n스타트업의 AI 활용 역량 강화를 지원하기 위해「2026 AI 솔루션 세미나」를 개최합니다.\r\n\r\n아울러 세미나에 참여해 주신 기업을 대상으로 AI 전문가와 함께하는 1:1 온라인 기술 컨설팅 참여 기회도 제공할 예정이오니, 많은 관심과 적극적인 참여를 부탁드립니다.\r\n",
+    "support_detail": "AI 기반 서비스 고도화 및 사업화 전략과 업무 프로세스 혁신 방안을 공유하고,\r\n스타트업의 AI 활용 역량 강화를 지원하기 위해「2026 AI 솔루션 세미나」를 개최합니다.\r\n\r\n아울러 세미나에 참여해 주신 기업을 대상으로 AI 전문가와 함께하는 1:1 온라인 기술 컨설팅 참여 기회도 제공할 예정이오니, 많은 관심과 적극적인 참여를 부탁드립니다.\r\n",
+    "categories": "창업지원 K-Startup 시설ㆍ공간ㆍ보육 서울",
+    "life_cycle": "청년 창업",
+    "contact": "서울창업허브 창동",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179888",
+    "online_apply_url": "https://www.startup-plus.kr/project/PRJ007735",
+    "conditions": [
+      {
+        "target_detail": "AI 기반 서비스 및 업무 프로세스 고도화를 희망하는 서울시 소재 스타트업, 초기·예비 창업자",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
     "id": "kstartup-179887",
     "name": "2027년 글로벌 액셀러레이팅(GMEP) 지원사업 주관기관 모집 공고",
     "summary": "국내 창업기업의 해외 진출 가능성 탐색 및 글로벌 시장 안착지원을 수행할 범부처 협업 글로벌 액셀러레이팅(GMEP) 주관기관을 다음과 같이 모집 공고합니다.",
@@ -813,34 +1177,6 @@
   },
   {
     "source": "kstartup",
-    "id": "kstartup-179886",
-    "name": "서울디자인런 2026 - 돈 없이도 줄 세우는 브랜드의 비밀",
-    "summary": "디자인 분야 창업 활성화를 위한 교육 참여자를 모집하고 있으니 많은 관심과 참여 부탁드립니다.",
-    "dept": "(주)오픈놀",
-    "ministry": "민간",
-    "apply_start": "20261125",
-    "apply_end": "20261202",
-    "apply_type": "",
-    "apply_detail": "https://event-us.kr/openknowl2/event/140701",
-    "support_type": "창업교육",
-    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-    "amount_summary": "디자인 분야 창업 활성화를 위한 교육 참여자를 모집하고 있으니 많은 관심과 참여 부탁드립니다.",
-    "support_detail": "디자인 분야 창업 활성화를 위한 교육 참여자를 모집하고 있으니 많은 관심과 참여 부탁드립니다.",
-    "categories": "창업지원 K-Startup 창업교육 전국",
-    "life_cycle": "청년 창업",
-    "contact": "(주)오픈놀",
-    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179886",
-    "online_apply_url": "https://event-us.kr/openknowl2/event/140701",
-    "conditions": [
-      {
-        "target_detail": "디자인창업에 관심있는 누구나",
-        "exclude": ""
-      }
-    ],
-    "documents": ""
-  },
-  {
-    "source": "kstartup",
     "id": "kstartup-179884",
     "name": "2026년 달구벌여성창업보육센터 6차 입주기업 모집",
     "summary": "달구벌여성인력개발센터는 『달구벌여성창업보육센터』운영을 통해 창의적 아이디어 및 우수 기술력을 보유한 여성(예비)창업가가 초기에서 성장으로 이어지는 기반을 마련하는데 도움이 되고자 다음과 같이 입주기업을 모집합니다.\r\n\r\n",
@@ -862,34 +1198,6 @@
     "conditions": [
       {
         "target_detail": "- 대구지역 여성 중 우수한 창업아이템을 보유하고 창업의지가 강한 예비창업자 또는 대구지역 소재 3년 미만 창업자\r\n- 공고일 기준 대구광역시에 주민등록(또는 사업자등록)이 되어 있는 자\r\n※ 예비창업자의 경우 입주 계약 후 3개월 이내 달구벌여성창업보육센터로 사업자등록이 가능한 자\r\n※ 기창업자의 경우 입주 계약 후 1개월 이내 주사업장(본사) 이전이 가능한 기업",
-        "exclude": ""
-      }
-    ],
-    "documents": ""
-  },
-  {
-    "source": "kstartup",
-    "id": "kstartup-179883",
-    "name": "「2026년 제4회 부기테크 투자쇼 」일반 참가자(참관객) 모집",
-    "summary": "부산광역시와 부산기술창업투자원은 지역 기업의 스케일업 자금 유치 및 투자사 접점 확대를 위해 추진하는 '2026년 제5회 부기테크 투자쇼' 일반인 참관객을 모집하오니 많은 관심과 신청 부탁드립니다.\r\n",
-    "dept": "부산기술창업투자원",
-    "ministry": "공공기관",
-    "apply_start": "20261125",
-    "apply_end": "20261202",
-    "apply_type": "",
-    "apply_detail": "https://busanstartup.kr/biz_sup/2364?mcode=biz02",
-    "support_type": "행사ㆍ네트워크",
-    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-    "amount_summary": "부산광역시와 부산기술창업투자원은 지역 기업의 스케일업 자금 유치 및 투자사 접점 확대를 위해 추진하는 '2026년 제5회 부기테크 투자쇼' 일반인 참관객을 모집하오니 많은 관심과 신청 부탁드립니다.\r\n",
-    "support_detail": "부산광역시와 부산기술창업투자원은 지역 기업의 스케일업 자금 유치 및 투자사 접점 확대를 위해 추진하는 '2026년 제5회 부기테크 투자쇼' 일반인 참관객을 모집하오니 많은 관심과 신청 부탁드립니다.\r\n",
-    "categories": "창업지원 K-Startup 행사ㆍ네트워크 전국",
-    "life_cycle": "청년 창업",
-    "contact": "부산기술창업투자원",
-    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179883",
-    "online_apply_url": "https://busanstartup.kr/biz_sup/2364?mcode=biz02",
-    "conditions": [
-      {
-        "target_detail": "예비창업자, 창업기업, 투자사 등",
         "exclude": ""
       }
     ],
@@ -1030,62 +1338,6 @@
     "conditions": [
       {
         "target_detail": "아래 세가지 모두 해당하는 자\r\n1. 인공지능 기술 및 서비스를 보유하거나 추진중인 창업기업, 예비창업자\r\n2. 2020년 1월 이후 설립 창업 기업 또는 창업 준비 중인 예비창업자\r\n3. 최종 선정 후 30일 이내 서울 AI 허브로 주소지(본사or연구소) 이전/등록 가능한 기",
-        "exclude": ""
-      }
-    ],
-    "documents": ""
-  },
-  {
-    "source": "kstartup",
-    "id": "kstartup-179874",
-    "name": "「제3회 K-ROBOTICS STARTUP CUP」 GRAND FINAL 참가 신청(~12/3 목)",
-    "summary": "로봇 등 피지컬 AI 혁신의 새로운 무대, 제3회 K-ROBOTICS STARTUP CUP GRAND FINAL에 오신 여러분을 환영합니다.\r\nFresh·Deep Track의 본선 진출 10개 팀이 로봇 AI, 촉각센서, 산업 자동화 등 피지컬 AI 핵심 기술과 사업화 가능성을 선보입니다.\r\n미래 로봇산업을 이끌 혁신의 순간을 함께해 주시기 바랍니다.",
-    "dept": "(주)아이피에스벤처스",
-    "ministry": "민간",
-    "apply_start": "20261124",
-    "apply_end": "20261202",
-    "apply_type": "",
-    "apply_detail": "https://docs.google.com/forms/d/1ZH3x77Bj0pCTUkFSTfWrXKJ9InXqX3MMMy1-JcMeT4U/edit",
-    "support_type": "행사ㆍ네트워크",
-    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-    "amount_summary": "로봇 등 피지컬 AI 혁신의 새로운 무대, 제3회 K-ROBOTICS STARTUP CUP GRAND FINAL에 오신 여러분을 환영합니다.\r\nFresh·Deep Track의 본선 진출 10개 팀이 로봇 AI, 촉각센서, 산업 자동화 등 피지컬 AI 핵심 기술과 사업화 가능성을 선보입니다.\r\n미래 로봇산업을 이끌 혁신의 순간을 함께해 주시기 바랍니다.",
-    "support_detail": "로봇 등 피지컬 AI 혁신의 새로운 무대, 제3회 K-ROBOTICS STARTUP CUP GRAND FINAL에 오신 여러분을 환영합니다.\r\nFresh·Deep Track의 본선 진출 10개 팀이 로봇 AI, 촉각센서, 산업 자동화 등 피지컬 AI 핵심 기술과 사업화 가능성을 선보입니다.\r\n미래 로봇산업을 이끌 혁신의 순간을 함께해 주시기 바랍니다.",
-    "categories": "창업지원 K-Startup 행사ㆍ네트워크 전국",
-    "life_cycle": "청년 창업",
-    "contact": "(주)아이피에스벤처스",
-    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179874",
-    "online_apply_url": "https://docs.google.com/forms/d/1ZH3x77Bj0pCTUkFSTfWrXKJ9InXqX3MMMy1-JcMeT4U/edit",
-    "conditions": [
-      {
-        "target_detail": "로봇 등 피지컬 AI 분야에 관심 있는 누구나 ",
-        "exclude": ""
-      }
-    ],
-    "documents": ""
-  },
-  {
-    "source": "kstartup",
-    "id": "kstartup-179873",
-    "name": "2026 서울창업허브 공덕 12월 허브아워 - 투자, 유통, 브랜드",
-    "summary": "서울창업허브 공덕은 매월 테마별 정기 네트워크 연결을 하고 있습니다\r\n(투자, 글로벌, O.I., 기타분야 등)\r\n\r\n이에, 12월의 허브아워(투자, 유통, 브랜)를 개최하고자 합니다\r\n아래사항 및 포스터 참고하시어 관심있으신 분들께서는 지원 부탁드립니다\r\n\r\n○ 신청링크: https://forms.gle/djn17M1CiS5zaTqA6\r\n\r\n■ 건      명: 2026 서울창업허브 공덕 12월의 허브아워 - 투자, 유통, 브랜딩\r\n■ 주      제: 투자, 유통, 브랜딩\r\n   ※ 세부내용은 붙임파일 참조\r\n■ 모집기간: ~ 2026. 12. 2.(수)까지\r\n■ 모집대상: 서울 소재 스타트업(업력은 파트너별 상이)\r\n   ※ 서울 소재 본점, 지점 혹은 기업부설연구소 中 1가지라도 해당 될 경우 서울 소재로 인정\r\n■ 선정안내: 2026. 12. 3.(목) ~ 12. 4.(금) ※ 일정 확정 후 순차적으로 안내 예정이며, 신청기업 많을 경우 선정안내가 다소 늦어질 수 있습니다\r\n■ 개최일자 및 장소: 링크 접속 후 붙임파일 참조",
-    "dept": "(재)서울경제진흥원",
-    "ministry": "공공기관",
-    "apply_start": "20261123",
-    "apply_end": "20261202",
-    "apply_type": "",
-    "apply_detail": "https://hubgongdeok.startup-plus.kr/project/PRJ007731",
-    "support_type": "시설ㆍ공간ㆍ보육",
-    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-    "amount_summary": "서울창업허브 공덕은 매월 테마별 정기 네트워크 연결을 하고 있습니다\r\n(투자, 글로벌, O.I., 기타분야 등)\r\n\r\n이에, 12월의 허브아워(투자, 유통, 브랜)를 개최하고자 합니다\r\n아래사항 및 포스터 참고하시어 관심있으신 분들께서는 지원 부탁드립니다\r\n\r\n○ 신청링크: https://forms.gle/djn17M1CiS5zaTqA6\r\n\r\n■ 건      명: 2026 서울창업허브 공덕 12월의 허브아워 - 투자, 유통, 브랜딩\r\n■ 주      제: 투자, 유통, 브랜딩\r\n   ※ 세부내용은 붙임파일 참조\r\n■ 모집기간: ~ 2026. 12. 2.(수)까지\r\n■ 모집대상: 서울 소재 스타트업(업력은 파트너별 상이)\r\n   ※ 서울 소재 본점, 지점 혹은 기업부설연구소 中 1가지라도 해당 될 경우 서울 소재로 인정\r\n■ 선정안내: 2026. 12. 3.(목) ~ 12. 4.(금) ※ 일정 확정 후 순차적으로 안내 예정이며, 신청기업 많을 경우 선정안내가 다소 늦어질 수 있습니다\r\n■ 개최일자 및 장소: 링크 접속 후 붙임파일 참조",
-    "support_detail": "서울창업허브 공덕은 매월 테마별 정기 네트워크 연결을 하고 있습니다\r\n(투자, 글로벌, O.I., 기타분야 등)\r\n\r\n이에, 12월의 허브아워(투자, 유통, 브랜)를 개최하고자 합니다\r\n아래사항 및 포스터 참고하시어 관심있으신 분들께서는 지원 부탁드립니다\r\n\r\n○ 신청링크: https://forms.gle/djn17M1CiS5zaTqA6\r\n\r\n■ 건      명: 2026 서울창업허브 공덕 12월의 허브아워 - 투자, 유통, 브랜딩\r\n■ 주      제: 투자, 유통, 브랜딩\r\n   ※ 세부내용은 붙임파일 참조\r\n■ 모집기간: ~ 2026. 12. 2.(수)까지\r\n■ 모집대상: 서울 소재 스타트업(업력은 파트너별 상이)\r\n   ※ 서울 소재 본점, 지점 혹은 기업부설연구소 中 1가지라도 해당 될 경우 서울 소재로 인정\r\n■ 선정안내: 2026. 12. 3.(목) ~ 12. 4.(금) ※ 일정 확정 후 순차적으로 안내 예정이며, 신청기업 많을 경우 선정안내가 다소 늦어질 수 있습니다\r\n■ 개최일자 및 장소: 링크 접속 후 붙임파일 참조",
-    "categories": "창업지원 K-Startup 시설ㆍ공간ㆍ보육 서울",
-    "life_cycle": "청년 창업",
-    "contact": "(재)서울경제진흥원",
-    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179873",
-    "online_apply_url": "https://hubgongdeok.startup-plus.kr/project/PRJ007731",
-    "conditions": [
-      {
-        "target_detail": "서울 소재 스타트업",
         "exclude": ""
       }
     ],
@@ -1261,62 +1513,6 @@
   },
   {
     "source": "kstartup",
-    "id": "kstartup-179857",
-    "name": "2026년 보건의료 빅데이터 미래포럼",
-    "summary": "\"보건의료 AX, 데이터 활용에서 국민이 체감하는 미래로\"를 주제로 「2026년 보건의료 빅데이터 미래포럼」을 개최하오니 많은 관심과 참여바랍니다.\r\n",
-    "dept": "건강보험심사평가원",
-    "ministry": "공공기관",
-    "apply_start": "20261120",
-    "apply_end": "20261202",
-    "apply_type": "",
-    "apply_detail": "https://2026bigdataforum.netlify.app/",
-    "support_type": "행사ㆍ네트워크",
-    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-    "amount_summary": "\"보건의료 AX, 데이터 활용에서 국민이 체감하는 미래로\"를 주제로 「2026년 보건의료 빅데이터 미래포럼」을 개최하오니 많은 관심과 참여바랍니다.\r\n",
-    "support_detail": "\"보건의료 AX, 데이터 활용에서 국민이 체감하는 미래로\"를 주제로 「2026년 보건의료 빅데이터 미래포럼」을 개최하오니 많은 관심과 참여바랍니다.\r\n",
-    "categories": "창업지원 K-Startup 행사ㆍ네트워크 서울",
-    "life_cycle": "청년 창업",
-    "contact": "건강보험심사평가원",
-    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179857",
-    "online_apply_url": "https://2026bigdataforum.netlify.app/",
-    "conditions": [
-      {
-        "target_detail": "보건의료 빅데이터·AI 관련 연구자·전문가, 유관기관 관계자 및 관심있는 일반 국민",
-        "exclude": ""
-      }
-    ],
-    "documents": ""
-  },
-  {
-    "source": "kstartup",
-    "id": "kstartup-179854",
-    "name": "2026 첨단산업 스케일업 AX·PoC 지원 성과공유회",
-    "summary": "AI 전환(AX) 도입 성과와 대기업 협업 기술실증(PoC) 성과를 한자리에서 공유하는\r\n\r\n「AX·PoC 지원 성과공유회」에 참관하실 분들을 모집합니다.",
-    "dept": "경기창조경제혁신센터",
-    "ministry": "공공기관",
-    "apply_start": "20261120",
-    "apply_end": "20261202",
-    "apply_type": "",
-    "apply_detail": "https://eventcceiujb.netlify.app/",
-    "support_type": "행사ㆍ네트워크",
-    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-    "amount_summary": "AI 전환(AX) 도입 성과와 대기업 협업 기술실증(PoC) 성과를 한자리에서 공유하는\r\n\r\n「AX·PoC 지원 성과공유회」에 참관하실 분들을 모집합니다.",
-    "support_detail": "AI 전환(AX) 도입 성과와 대기업 협업 기술실증(PoC) 성과를 한자리에서 공유하는\r\n\r\n「AX·PoC 지원 성과공유회」에 참관하실 분들을 모집합니다.",
-    "categories": "창업지원 K-Startup 행사ㆍ네트워크 전국",
-    "life_cycle": "청년 창업",
-    "contact": "경기창조경제혁신센터",
-    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179854",
-    "online_apply_url": "https://eventcceiujb.netlify.app/",
-    "conditions": [
-      {
-        "target_detail": "기술창업에 관심 있는 누구나 ",
-        "exclude": ""
-      }
-    ],
-    "documents": ""
-  },
-  {
-    "source": "kstartup",
     "id": "kstartup-179853",
     "name": "[강동구 청년해냄센터] 취약분야 상시 컨설팅 12월 참가자 모집 공고",
     "summary": "강동구 청년해냄센터에서 12월 취약 분야 상시 컨설팅 계획을 다음과 같이 공고하니 참여 희망자는 안내에 따라 신청하시기 바랍니다.",
@@ -1450,34 +1646,6 @@
     "conditions": [
       {
         "target_detail": "서울 소재 뷰티 분야 중소기업",
-        "exclude": ""
-      }
-    ],
-    "documents": ""
-  },
-  {
-    "source": "kstartup",
-    "id": "kstartup-179842",
-    "name": "[연세대학교·이화여자대학교·건국대학교] 2026 AI × 바이오 융합기술 파트너링데이 개최",
-    "summary": "「2026 AI × 바이오 융합기술 파트너링데이」를 개최하오니 적극적인 관심과 참여를 바랍니다.\r\n\r\n",
-    "dept": "(주)시공아이피씨",
-    "ministry": "민간",
-    "apply_start": "20261119",
-    "apply_end": "20261202",
-    "apply_type": "",
-    "apply_detail": "https://sigong-biz.com/aixbio?pcate=apply",
-    "support_type": "사업화",
-    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-    "amount_summary": "「2026 AI × 바이오 융합기술 파트너링데이」를 개최하오니 적극적인 관심과 참여를 바랍니다.\r\n\r\n",
-    "support_detail": "「2026 AI × 바이오 융합기술 파트너링데이」를 개최하오니 적극적인 관심과 참여를 바랍니다.\r\n\r\n",
-    "categories": "창업지원 K-Startup 사업화 전국",
-    "life_cycle": "청년 창업",
-    "contact": "(주)시공아이피씨",
-    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179842",
-    "online_apply_url": "https://sigong-biz.com/aixbio?pcate=apply",
-    "conditions": [
-      {
-        "target_detail": "AI·바이오 융합기술에 관심 있는 기업 및 유관기관 관계자",
         "exclude": ""
       }
     ],
@@ -1646,34 +1814,6 @@
     "conditions": [
       {
         "target_detail": "K-뷰티 테크, 이너뷰티 및 마이크로바이옴 분야에서 아래 요건 중 3개 이상을 충족하는 스타트업\r\n- Seed~Series B 단계 기업\r\n- PoC 경험 또는 상용화 가능한 기술 보유 기업\r\n- 뷰티, 헬스케어, 바이오 분야 핵심 기술 보유 기업\r\n- 일본어 발표가 가능하거나 준비 의지가 있는 팀\r\n- 2027년 2월 일본 현지 프로그램 참석이 가능한 팀\r\n\r\n※ 일본 사업 경험은 필수 사항이 아닙니다.\r\n※ 사업소개서는 영문 또는 일본어로 제출해야 합니다.",
-        "exclude": ""
-      }
-    ],
-    "documents": ""
-  },
-  {
-    "source": "kstartup",
-    "id": "kstartup-179830",
-    "name": "2026년 위치정보 보호조치 교육 (8차)",
-    "summary": "방송미디어통신위원회와 한국인터넷진흥원이 추진하는 「2026년 위치정보 보호조치 교육」을 안내드립니다.\r\n위치정보 활용 과정에서 법적 의무나 보호조치 이행 기준 등이 막연하게 느껴졌다면, 이번 교육을 통해 사업 운영에 필요한 기본 사항을 점검해보시기 바랍니다.\r\n",
-    "dept": "(주)아이전스",
-    "ministry": "민간",
-    "apply_start": "20261117",
-    "apply_end": "20261202",
-    "apply_type": "",
-    "apply_detail": "https://forms.gle/M1CXDiDnJuQe8wdt5",
-    "support_type": "멘토링ㆍ컨설팅ㆍ교육",
-    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-    "amount_summary": "방송미디어통신위원회와 한국인터넷진흥원이 추진하는 「2026년 위치정보 보호조치 교육」을 안내드립니다.\r\n위치정보 활용 과정에서 법적 의무나 보호조치 이행 기준 등이 막연하게 느껴졌다면, 이번 교육을 통해 사업 운영에 필요한 기본 사항을 점검해보시기 바랍니다.\r\n",
-    "support_detail": "방송미디어통신위원회와 한국인터넷진흥원이 추진하는 「2026년 위치정보 보호조치 교육」을 안내드립니다.\r\n위치정보 활용 과정에서 법적 의무나 보호조치 이행 기준 등이 막연하게 느껴졌다면, 이번 교육을 통해 사업 운영에 필요한 기본 사항을 점검해보시기 바랍니다.\r\n",
-    "categories": "창업지원 K-Startup 멘토링ㆍ컨설팅ㆍ교육 전국",
-    "life_cycle": "청년 창업",
-    "contact": "(주)아이전스",
-    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179830",
-    "online_apply_url": "https://forms.gle/M1CXDiDnJuQe8wdt5",
-    "conditions": [
-      {
-        "target_detail": "위치정보사업자, 위치기반서비스사업자 및 예비사업자 등 위치정보와 관련된 일을 하시는 모든 분들",
         "exclude": ""
       }
     ],
