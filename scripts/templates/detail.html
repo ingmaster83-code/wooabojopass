@@ -98,7 +98,7 @@
         {% for tag in item.tag_list %}<span class="detail-hero-tag">{{ tag }}</span>{% endfor %}
       </div>
       <h1>{{ item.name }}</h1>
-      <p class="detail-hero-dept">{{ item.dept }}{% if item.ministry and item.ministry != item.dept %} · {{ item.ministry }}{% endif %}</p>
+      <p class="detail-hero-dept">{% if item.dept_hub %}<a href="..{{ item.dept_hub }}" style="color:inherit;text-decoration:underline;">{{ item.dept }}</a>{% else %}{{ item.dept }}{% endif %}{% if item.ministry and item.ministry != item.dept %} · {{ item.ministry }}{% endif %}</p>
 
       <div class="detail-hero-grid">
         <div class="detail-hero-item">

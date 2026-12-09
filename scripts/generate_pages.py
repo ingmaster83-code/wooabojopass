@@ -628,6 +628,7 @@ def build_category_page(title, description, items, category_type,
       </div>
       <div class="footer-links">
         <a href="{base_path}list.html">전체 목록</a>
+        <a href="{base_path}기관/index.html">기관별 지원금</a>
         <a href="{base_path}privacy.html">개인정보처리방침</a>
       </div>
     </div>
@@ -780,10 +781,15 @@ def main():
     print(f"  전체: {len(all_items)}건 빌드 완료")
 
     # ── 페이지 생성
+    import sys
+    sys.modules.setdefault("generate_pages", sys.modules[__name__])
+    import add_dept_pages
+    add_dept_pages.assign(all_items)
     generate_detail_pages(all_items)
     generate_target_pages(all_items)
     generate_field_pages(all_items)
     generate_sitemap(all_items)
+    add_dept_pages.run(all_items)
 
     # ── docs/data/ 에 JSON 복사 (클라이언트 사이드 로드용)
     docs_data_dir = DOCS_DIR / "data"
