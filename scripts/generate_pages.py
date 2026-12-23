@@ -453,6 +453,7 @@ def generate_detail_pages(all_items):
     """지원금별 상세 페이지 생성"""
     tmpl = env.get_template("detail.html")
     generated = 0
+    written = set()
 
     # 관련 지원금 인덱스 (대상자 기준)
     target_index = {}
@@ -483,6 +484,7 @@ def generate_detail_pages(all_items):
         try:
             html = tmpl.render(item=item, year=datetime.now().year)
             out_path.write_text(html, encoding="utf-8")
+            written.add(item["slug"])
             generated += 1
         except Exception as e:
             print(f"  [오류] {item.get('name')}: {e}")
@@ -491,7 +493,7 @@ def generate_detail_pages(all_items):
             print(f"  상세 페이지 {generated}건 생성 중...")
 
     print(f"✓ 상세 페이지 총 {generated}건 생성")
-    return generated
+    return written
 
 
 def generate_target_pages(all_items):
@@ -788,7 +790,9 @@ def main():
     sys.modules.setdefault("generate_pages", sys.modules[__name__])
     import add_dept_pages
     add_dept_pages.assign(all_items)
-    generate_detail_pages(all_items)
+    written = generate_detail_pages(all_items)
+    import stale_pages
+    stale_pages.run(written)
     generate_target_pages(all_items)
     generate_field_pages(all_items)
     generate_sitemap(all_items)
