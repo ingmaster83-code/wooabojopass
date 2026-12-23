@@ -1,6 +1,138 @@
 [
   {
     "source": "kstartup",
+    "id": "kstartup-180026",
+    "sn": 180026,
+    "page": "startup/180026.html",
+    "series": "2027년 상반기 신촌 청년푸드스토어 청년창업가 모집 공고",
+    "region": "전국",
+    "category": "창업교육",
+    "name": "2027년 상반기 신촌 청년푸드스토어 청년창업가 모집 공고",
+    "summary": "신촌 청년푸드스토어에 입점할 청년창업가 및 청년창업기업을 아래와 같이 모집하오니, 청년 창업에 대한 열정과 도전정신으로 매장을 운영할 역량 있는 청년들의 많은 참여를 바랍니다.",
+    "dept": "서울특별시 서대문구청장",
+    "ministry": "지자체",
+    "apply_start": "20261223",
+    "apply_end": "20270118",
+    "apply_type": "",
+    "apply_detail": "growyouth@sdm.go.kr",
+    "support_type": "창업교육",
+    "target_summary": "창업 일반인 예비창업자,7년미만",
+    "amount_summary": "신촌 청년푸드스토어에 입점할 청년창업가 및 청년창업기업을 아래와 같이 모집하오니, 청년 창업에 대한 열정과 도전정신으로 매장을 운영할 역량 있는 청년들의 많은 참여를 바랍니다.",
+    "support_detail": "신촌 청년푸드스토어에 입점할 청년창업가 및 청년창업기업을 아래와 같이 모집하오니, 청년 창업에 대한 열정과 도전정신으로 매장을 운영할 역량 있는 청년들의 많은 참여를 바랍니다.",
+    "categories": "창업지원 K-Startup 창업교육 전국",
+    "life_cycle": "청년 창업",
+    "contact": "서울특별시 서대문구청장",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180026",
+    "online_apply_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180026",
+    "conditions": [
+      {
+        "target_detail": "□ 공고일 기준 19세 이상 39세 이하 청년으로서 (1986.12.24. 이후 출생자)\n❍ 공고일 기준 사업자등록이 되어 있지 않은 자(사업자등록 이력이 있어도 공고일 현재 폐업 신고 등으로 사업자가 아닌 경우 가능)\n❍ 공고일 기준 재직 중(건강보험 직장가입자)이 아닌 자\n❍ 공고일 기준 재학 중(휴학 포함)이 아닌 자\n※개인 또는 팀으로 신청할 수 있으며, 팀일 경우 모든 구성원이 신청자격을 갖추고 결격사유가 없어야 함.\n□ 중소기업창업법에 따른 청년창업기업 (사업개시일로부터 7년 미만의 기업으로서 대표자의 연령이 39세 이하인 기업)\n❍ 공고일 기준 사업자등록이 되어 있는 기업(단, 휴업 중인 경우 불가)",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
+    "id": "kstartup-180025",
+    "sn": 180025,
+    "page": "startup/180025.html",
+    "series": "맞춤형 예비창업가 발굴·육성",
+    "region": "전남광주",
+    "category": "사업화",
+    "name": "광주청년창업지원센터 입주스타트업(21기) 모집 공고",
+    "summary": "광주테크노파크에서 지역 내 청년(예비)창업가들은 전문기업으로 육성 및 지원하고자 입주스타트업을 모집하오니 많은 참여바랍니다.",
+    "dept": "(재)광주테크노파크",
+    "ministry": "공공기관",
+    "apply_start": "20261224",
+    "apply_end": "20270113",
+    "apply_type": "",
+    "apply_detail": "jjanggon@gjtp.or.kr",
+    "support_type": "사업화",
+    "target_summary": "창업 청소년,대학생,일반인,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만",
+    "amount_summary": "광주테크노파크에서 지역 내 청년(예비)창업가들은 전문기업으로 육성 및 지원하고자 입주스타트업을 모집하오니 많은 참여바랍니다.",
+    "support_detail": "광주테크노파크에서 지역 내 청년(예비)창업가들은 전문기업으로 육성 및 지원하고자 입주스타트업을 모집하오니 많은 참여바랍니다.",
+    "categories": "창업지원 K-Startup 사업화 전남광주",
+    "life_cycle": "청년 창업",
+    "contact": "(재)광주테크노파크",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180025",
+    "online_apply_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180025",
+    "conditions": [
+      {
+        "target_detail": "- 공고일 이전 전남광주통합특별시에 본사를 두고 사업을 영위하는 창업 3년 이내(2023.12.24~2026.12.24)기업 또는 주민등록표(등본)상 전남광주통합특별시에 주소지를 가진 예비창업자(팀)\n- (공통) 구성인력(대표)의 나이가 만 15~39세 이하\n- (공통)「중소기업 기술로드맵」에서 제시한 13개 전략분야에 해당하는 (예비)창업자(팀)",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
+    "id": "kstartup-180024",
+    "sn": 180024,
+    "page": "startup/180024.html",
+    "series": "[소담스퀘어 당산] 트렌드 코리아 2027 공동 저자 초청 소상공인 무료 온라인 특강",
+    "region": "전국",
+    "category": "창업교육",
+    "name": "[소담스퀘어 당산] 트렌드 코리아 2027 공동 저자 초청 소상공인 무료 온라인 특강",
+    "summary": "2027년 소비 트렌드 및 시장환경 변화에 대한 이해를 높이고, 소상공인의 시장 대응 역량 강화와 지속적인 성장을 지원하기 위한 온라인 특강 참여자를 모집하오니 많은 관심과 참여 부탁드립니다.",
+    "dept": "(주)오픈놀",
+    "ministry": "민간",
+    "apply_start": "20261223",
+    "apply_end": "20261228",
+    "apply_type": "",
+    "apply_detail": "https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202603010100&sprtBizTrgtYn=Y&groupNo=",
+    "support_type": "창업교육",
+    "target_summary": "창업 대학생,일반인,대학,연구기관,일반기업,1인 창조기업 1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+    "amount_summary": "2027년 소비 트렌드 및 시장환경 변화에 대한 이해를 높이고, 소상공인의 시장 대응 역량 강화와 지속적인 성장을 지원하기 위한 온라인 특강 참여자를 모집하오니 많은 관심과 참여 부탁드립니다.",
+    "support_detail": "2027년 소비 트렌드 및 시장환경 변화에 대한 이해를 높이고, 소상공인의 시장 대응 역량 강화와 지속적인 성장을 지원하기 위한 온라인 특강 참여자를 모집하오니 많은 관심과 참여 부탁드립니다.",
+    "categories": "창업지원 K-Startup 창업교육 전국",
+    "life_cycle": "청년 창업",
+    "contact": "(주)오픈놀",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180024",
+    "online_apply_url": "https://fanfandaero.kr/portal/v2/preSprtBizPbancDetail.do?sprtBizCd=202603010100&sprtBizTrgtYn=Y&groupNo=",
+    "conditions": [
+      {
+        "target_detail": "중소기업확인서상 (소상공인)에 해당하는 기업",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
+    "id": "kstartup-180023",
+    "sn": 180023,
+    "page": "startup/180023.html",
+    "series": "[테스티파이] 「2026 벤처브릿지 오픈이노베이션」 2회차 '아산의 기술에 더 큰 세상을 연결하다' 참가 기업 모집",
+    "region": "전국",
+    "category": "행사ㆍ네트워크",
+    "name": "[테스티파이] 「2026 벤처브릿지 오픈이노베이션」 2회차 '아산의 기술에 더 큰 세상을 연결하다' 참가 기업 모집의 건",
+    "summary": "AI반디차기술투자협회 네트워크를 기반으로 AI·반도체·디스플레이·자동차 등 충청권 주력산업 분야 창업기업과 투자사 및 대·중견기업 간\n협업 기회를 마련하고, 실질적인 사업 연계를 위하여 마련하였으니 많은 관심과 참여 부탁드립니다.",
+    "dept": "알파브라더스",
+    "ministry": "민간",
+    "apply_start": "20261222",
+    "apply_end": "20261231",
+    "apply_type": "",
+    "apply_detail": "https://tally.so/r/Ge1JLz",
+    "support_type": "행사ㆍ네트워크",
+    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+    "amount_summary": "AI반디차기술투자협회 네트워크를 기반으로 AI·반도체·디스플레이·자동차 등 충청권 주력산업 분야 창업기업과 투자사 및 대·중견기업 간\n협업 기회를 마련하고, 실질적인 사업 연계를 위하여 마련하였으니 많은 관심과 참여 부탁드립니다.",
+    "support_detail": "AI반디차기술투자협회 네트워크를 기반으로 AI·반도체·디스플레이·자동차 등 충청권 주력산업 분야 창업기업과 투자사 및 대·중견기업 간\n협업 기회를 마련하고, 실질적인 사업 연계를 위하여 마련하였으니 많은 관심과 참여 부탁드립니다.",
+    "categories": "창업지원 K-Startup 행사ㆍ네트워크 전국",
+    "life_cycle": "청년 창업",
+    "contact": "알파브라더스",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180023",
+    "online_apply_url": "https://tally.so/r/Ge1JLz",
+    "conditions": [
+      {
+        "target_detail": "- 모집대상 : 아산시 소재 (예비)창업자, 초기 창업자 및 창업기업 또는 아산시로 사업 거점 이전을 희망하는 기업\n  ※ 현재 아산시 내 사업장 소재지가 없는 기업은 후속 지원 확정 시 본점·공장·연구소 등 사업 거점을 아산시로 이전해야 합니다.\n- 우대사항 : 업력 3년 미만 예비 및 초기 창업기업 우대",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
     "id": "kstartup-180022",
     "sn": 180022,
     "page": "startup/180022.html",
@@ -397,6 +529,39 @@
   },
   {
     "source": "kstartup",
+    "id": "kstartup-180009",
+    "sn": 180009,
+    "page": "startup/180009.html",
+    "series": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고",
+    "region": "전국",
+    "category": "사업화",
+    "name": "2027년 중앙부처 및 지방정부 창업지원사업 통합공고",
+    "summary": "｢중소기업창업 지원법｣ 제14조(창업정책정보의 수집 및 제공)에 따라 2027년 창업지원사업을 공고하오니, 창업기업 및 예비창업자의 적극적인 참여를 바랍니다.",
+    "dept": "중소벤처기업부장관",
+    "ministry": "공공기관",
+    "apply_start": "20261223",
+    "apply_end": "20271231",
+    "apply_type": "",
+    "apply_detail": "",
+    "support_type": "사업화",
+    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
+    "amount_summary": "｢중소기업창업 지원법｣ 제14조(창업정책정보의 수집 및 제공)에 따라 2027년 창업지원사업을 공고하오니, 창업기업 및 예비창업자의 적극적인 참여를 바랍니다.",
+    "support_detail": "｢중소기업창업 지원법｣ 제14조(창업정책정보의 수집 및 제공)에 따라 2027년 창업지원사업을 공고하오니, 창업기업 및 예비창업자의 적극적인 참여를 바랍니다.",
+    "categories": "창업지원 K-Startup 사업화 전국",
+    "life_cycle": "청년 창업",
+    "contact": "중소벤처기업부장관",
+    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180009",
+    "online_apply_url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180009",
+    "conditions": [
+      {
+        "target_detail": "각 지원사업 모집 공고문 참고",
+        "exclude": ""
+      }
+    ],
+    "documents": ""
+  },
+  {
+    "source": "kstartup",
     "id": "kstartup-180007",
     "sn": 180007,
     "page": "startup/180007.html",
@@ -456,39 +621,6 @@
     "conditions": [
       {
         "target_detail": "창업기업 지원역량*을 보유한 공공기관, 대학·연구기관, 민간기관(협·단체, 투자 전문기관 포함) 등 모든 유형의 기관\n\n  * 일반·기술 및 로컬트랙 지원분야별 (예비)창업자 보육, 프로그램 운영 경험, 자격요건을 갖춘 책임 멘토 Pool 등 자체·협력 인프라 보유",
-        "exclude": ""
-      }
-    ],
-    "documents": ""
-  },
-  {
-    "source": "kstartup",
-    "id": "kstartup-180005",
-    "sn": 180005,
-    "page": "startup/180005.html",
-    "series": "과학기술사업화진흥원 제2026-42호",
-    "region": "전국",
-    "category": "행사ㆍ네트워크",
-    "name": "2026 실험실 창업기업 투자유치 역량 고도화 데모데이 투자자 모집",
-    "summary": "과학기술사업화진흥원(COMPA) 2026 실험실 창업기업 투자유치 역량 고도화 데모데이에 투자기관 관계자 여러분을 초청하오니, 많은 관심과 신청 부탁드립니다.",
-    "dept": "주식회사 내비온파트너스",
-    "ministry": "민간",
-    "apply_start": "20261216",
-    "apply_end": "20261223",
-    "apply_type": "",
-    "apply_detail": "https://forms.gle/qHJn9X7wY6ptLUMu7",
-    "support_type": "행사ㆍ네트워크",
-    "target_summary": "창업 대학생,일반인,대학,연구기관,일반기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만",
-    "amount_summary": "과학기술사업화진흥원(COMPA) 2026 실험실 창업기업 투자유치 역량 고도화 데모데이에 투자기관 관계자 여러분을 초청하오니, 많은 관심과 신청 부탁드립니다.",
-    "support_detail": "과학기술사업화진흥원(COMPA) 2026 실험실 창업기업 투자유치 역량 고도화 데모데이에 투자기관 관계자 여러분을 초청하오니, 많은 관심과 신청 부탁드립니다.",
-    "categories": "창업지원 K-Startup 행사ㆍ네트워크 전국",
-    "life_cycle": "청년 창업",
-    "contact": "주식회사 내비온파트너스",
-    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=180005",
-    "online_apply_url": "https://forms.gle/qHJn9X7wY6ptLUMu7",
-    "conditions": [
-      {
-        "target_detail": "국내 AC · VC · CVC 등 투자기관",
         "exclude": ""
       }
     ],
@@ -793,39 +925,6 @@
   },
   {
     "source": "kstartup",
-    "id": "kstartup-179993",
-    "sn": 179993,
-    "page": "startup/179993.html",
-    "series": "실패하지 않는 사업계획서 작성 전략 : PSST 구조 완전 정복(제12차 DDM 벤처스타트업 아카데미)",
-    "region": "전국",
-    "category": "멘토링ㆍ컨설팅ㆍ교육",
-    "name": "실패하지 않는 사업계획서 작성 전략 : PSST 구조 완전 정복(제12차 DDM 벤처스타트업 아카데미)",
-    "summary": "지난 특강의 호응에 힘입어, \n「반드시 알아야 할 실패 없는 사업계획서 작성 전략」 앵콜 특강이 다시 찾아옵니다. \n신혜림 대표(창업神내림)와 함께 사업계획서의 핵심 구성과 설득력을 높이는 작성 전략을 알아보세요.",
-    "dept": "DDM 청년창업센터 유니콘",
-    "ministry": "교육기관",
-    "apply_start": "20261214",
-    "apply_end": "20261223",
-    "apply_type": "",
-    "apply_detail": "https://docs.google.com/forms/d/e/1FAIpQLSckTXzKSn3nkzmU2VpSr_W1WEc-OgG8BWZPGpkkV_p-Tdiwag/viewform",
-    "support_type": "멘토링ㆍ컨설팅ㆍ교육",
-    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-    "amount_summary": "지난 특강의 호응에 힘입어, \n「반드시 알아야 할 실패 없는 사업계획서 작성 전략」 앵콜 특강이 다시 찾아옵니다. \n신혜림 대표(창업神내림)와 함께 사업계획서의 핵심 구성과 설득력을 높이는 작성 전략을 알아보세요.",
-    "support_detail": "지난 특강의 호응에 힘입어, \n「반드시 알아야 할 실패 없는 사업계획서 작성 전략」 앵콜 특강이 다시 찾아옵니다. \n신혜림 대표(창업神내림)와 함께 사업계획서의 핵심 구성과 설득력을 높이는 작성 전략을 알아보세요.",
-    "categories": "창업지원 K-Startup 멘토링ㆍ컨설팅ㆍ교육 전국",
-    "life_cycle": "청년 창업",
-    "contact": "DDM 청년창업센터 유니콘",
-    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179993",
-    "online_apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSckTXzKSn3nkzmU2VpSr_W1WEc-OgG8BWZPGpkkV_p-Tdiwag/viewform",
-    "conditions": [
-      {
-        "target_detail": "- 이 공고를 본 스타트업 임직원 모두\n- 아이디어는 있는데 시작을 못하고 있는 예비창업자\n- 발표에 대한 막연한 두려움이 있는 스타트업 임직원\n- 창업이 뭔지 궁금한 청년 또는 예비창업자\n- 지금 나는 잘하고 있다고 착각하는 스타트업 임직원",
-        "exclude": ""
-      }
-    ],
-    "documents": ""
-  },
-  {
-    "source": "kstartup",
     "id": "kstartup-179992",
     "sn": 179992,
     "page": "startup/179992.html",
@@ -885,39 +984,6 @@
     "conditions": [
       {
         "target_detail": "- 관내 거주 또는 휴학 중인 청년(만19~39세) (창업팀 전원)\n- 공고일 기준 무직, 사업자 폐지 상태 (대표자)\n- 바리스타 자격증 소지자 (대표자)",
-        "exclude": ""
-      }
-    ],
-    "documents": ""
-  },
-  {
-    "source": "kstartup",
-    "id": "kstartup-179988",
-    "sn": 179988,
-    "page": "startup/179988.html",
-    "series": "서울창업허브 창동 운영",
-    "region": "전국",
-    "category": "시설ㆍ공간ㆍ보육",
-    "name": "2026년 서울창업허브 창동 성과공유회",
-    "summary": "서울창업허브 창동과 함께 숨 가쁘게 달려온 2026년 한 해를 마무리하며, 그동안의 연간 운영 성과와 우수사례를 공유하는 뜻깊은 자리를 마련했습니다.\n\n창업 유관기관 및 투자사 관계자, 그리고 선·후배 창업가들이 한자리에 모여 교류하는 네트워킹의 장이 열리오니, 올 한 해의 결실을 함께 나누고 내년도 도약을 준비할 창업기업 관계자분들의 많은 관심과 참여를 바랍니다.",
-    "dept": "서울창업허브 창동",
-    "ministry": "민간",
-    "apply_start": "20261210",
-    "apply_end": "20261223",
-    "apply_type": "",
-    "apply_detail": "https://www.startup-plus.kr/project/PRJ007760",
-    "support_type": "시설ㆍ공간ㆍ보육",
-    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-    "amount_summary": "서울창업허브 창동과 함께 숨 가쁘게 달려온 2026년 한 해를 마무리하며, 그동안의 연간 운영 성과와 우수사례를 공유하는 뜻깊은 자리를 마련했습니다.\n\n창업 유관기관 및 투자사 관계자, 그리고 선·후배 창업가들이 한자리에 모여 교류하는 네트워킹의 장이 열리오니, 올 한 해의 결실을 함께 나누고 내년도 도약을 준비할 창업기업 관계자분들의 많은 관심과 참여를 바랍니다.",
-    "support_detail": "서울창업허브 창동과 함께 숨 가쁘게 달려온 2026년 한 해를 마무리하며, 그동안의 연간 운영 성과와 우수사례를 공유하는 뜻깊은 자리를 마련했습니다.\n\n창업 유관기관 및 투자사 관계자, 그리고 선·후배 창업가들이 한자리에 모여 교류하는 네트워킹의 장이 열리오니, 올 한 해의 결실을 함께 나누고 내년도 도약을 준비할 창업기업 관계자분들의 많은 관심과 참여를 바랍니다.",
-    "categories": "창업지원 K-Startup 시설ㆍ공간ㆍ보육 전국",
-    "life_cycle": "청년 창업",
-    "contact": "서울창업허브 창동",
-    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179988",
-    "online_apply_url": "https://www.startup-plus.kr/project/PRJ007760",
-    "conditions": [
-      {
-        "target_detail": "서울창업허브 창동 입주·졸업기업, 지원사업 참여기업, 유관기관 관계자, 예비·초기 창업자 및 창업에 관심 있는 일반인 등",
         "exclude": ""
       }
     ],
@@ -1156,39 +1222,6 @@
   },
   {
     "source": "kstartup",
-    "id": "kstartup-179953",
-    "sn": 179953,
-    "page": "startup/179953.html",
-    "series": "2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고",
-    "region": "전국",
-    "category": "사업화",
-    "name": "2027년도 초격차 스타트업 프로젝트 기술 사업화 주관기관 모집 공고",
-    "summary": "초격차 스타트업 기술 완성·고도화를 통해 글로벌 진출과 국내·외 스케일업 지원을 위한「초격차 스타트업 프로젝트」주관기관을 다음과 같이 모집 공고합니다.",
-    "dept": "중소벤처기업부 장관",
-    "ministry": "공공기관",
-    "apply_start": "20261204",
-    "apply_end": "20261223",
-    "apply_type": "",
-    "apply_detail": "https://www.k-startup.go.kr/web/contents/webPMSBizUnvs.do?returnUrl=/screen/BMO0101M01?pbancId=0692901",
-    "support_type": "사업화",
-    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-    "amount_summary": "초격차 스타트업 기술 완성·고도화를 통해 글로벌 진출과 국내·외 스케일업 지원을 위한「초격차 스타트업 프로젝트」주관기관을 다음과 같이 모집 공고합니다.",
-    "support_detail": "초격차 스타트업 기술 완성·고도화를 통해 글로벌 진출과 국내·외 스케일업 지원을 위한「초격차 스타트업 프로젝트」주관기관을 다음과 같이 모집 공고합니다.",
-    "categories": "창업지원 K-Startup 사업화 전국",
-    "life_cycle": "청년 창업",
-    "contact": "중소벤처기업부 장관",
-    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179953",
-    "online_apply_url": "https://www.k-startup.go.kr/web/contents/webPMSBizUnvs.do?returnUrl=/screen/BMO0101M01?pbancId=0692901",
-    "conditions": [
-      {
-        "target_detail": "기술사업화 : 연구소, 공공기관, 대학 등 창업기업 기술사업화를 지원할 수 있는 내·외부 전문기관(조직, 인프라, R&D 등)",
-        "exclude": ""
-      }
-    ],
-    "documents": ""
-  },
-  {
-    "source": "kstartup",
     "id": "kstartup-179951",
     "sn": 179951,
     "page": "startup/179951.html",
@@ -1248,39 +1281,6 @@
     "conditions": [
       {
         "target_detail": "첨단산업 및 신산업 분야 중소·벤처 창업기업\n - 업력 7년 이내(신산업 분야의 경우 10년 이내)\n - 의정부시 소재 기업 \n - 의정부시 본사 이전 또는 지사, 연구소 등 설립 계획이 있는 기업",
-        "exclude": ""
-      }
-    ],
-    "documents": ""
-  },
-  {
-    "source": "kstartup",
-    "id": "kstartup-179941",
-    "sn": 179941,
-    "page": "startup/179941.html",
-    "series": "2027년 창업중심대학 신규 주관기관 모집공고",
-    "region": "전국",
-    "category": "사업화",
-    "name": "2027년 창업중심대학 신규 주관기관 모집공고",
-    "summary": "대학·청년·지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 다음과 같이 모집합니다.",
-    "dept": "중소벤처기업부",
-    "ministry": "공공기관",
-    "apply_start": "20261202",
-    "apply_end": "20261223",
-    "apply_type": "",
-    "apply_detail": "https://www.k-startup.go.kr/web/contents/webPMSBizUnvs.do?returnUrl=/screen/BMO0101M01?pbancId=0691401",
-    "support_type": "사업화",
-    "target_summary": "창업 대학 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-    "amount_summary": "대학·청년·지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 다음과 같이 모집합니다.",
-    "support_detail": "대학·청년·지역 창업 활성화를 위해 우수한 창업지원 역량을 보유한 창업중심대학 신규 주관기관을 다음과 같이 모집합니다.",
-    "categories": "창업지원 K-Startup 사업화 전국",
-    "life_cycle": "청년 창업",
-    "contact": "중소벤처기업부",
-    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179941",
-    "online_apply_url": "https://www.k-startup.go.kr/web/contents/webPMSBizUnvs.do?returnUrl=/screen/BMO0101M01?pbancId=0691401",
-    "conditions": [
-      {
-        "target_detail": "모집공고문에 따른 신청자격 및 요건을 충족하는 대학\n * 자세한 사항은 모집공고문 참조",
         "exclude": ""
       }
     ],
@@ -1545,39 +1545,6 @@
     "conditions": [
       {
         "target_detail": "[기술창업분야] 예비창업자 ~ 3년 이내 스타트업",
-        "exclude": ""
-      }
-    ],
-    "documents": ""
-  },
-  {
-    "source": "kstartup",
-    "id": "kstartup-179912",
-    "sn": 179912,
-    "page": "startup/179912.html",
-    "series": "[12월 창업 온라인 교육] K-2026 창업 초보를 위한 창업 A-Z 교육",
-    "region": "전국",
-    "category": "멘토링ㆍ컨설팅ㆍ교육",
-    "name": "창업 초보를 위한 창업 A-Z 교육",
-    "summary": "하우그로우 원격평생교육원에서는 12월 창업 교육에 참여할 참여자를 모집 중에 있으니 많은 신청 바랍니다.\n참여를 원하시는 분은 첨부드린 링크의 양식을 제출하여 신청해주십시오.",
-    "dept": "하우그로우 원격평생교육원",
-    "ministry": "민간",
-    "apply_start": "20261127",
-    "apply_end": "20261223",
-    "apply_type": "",
-    "apply_detail": "https://lms.howgrow.io/kstartup",
-    "support_type": "멘토링ㆍ컨설팅ㆍ교육",
-    "target_summary": "창업 일반인 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-    "amount_summary": "하우그로우 원격평생교육원에서는 12월 창업 교육에 참여할 참여자를 모집 중에 있으니 많은 신청 바랍니다.\n참여를 원하시는 분은 첨부드린 링크의 양식을 제출하여 신청해주십시오.",
-    "support_detail": "하우그로우 원격평생교육원에서는 12월 창업 교육에 참여할 참여자를 모집 중에 있으니 많은 신청 바랍니다.\n참여를 원하시는 분은 첨부드린 링크의 양식을 제출하여 신청해주십시오.",
-    "categories": "창업지원 K-Startup 멘토링ㆍ컨설팅ㆍ교육 전국",
-    "life_cycle": "청년 창업",
-    "contact": "하우그로우 원격평생교육원",
-    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=179912",
-    "online_apply_url": "https://lms.howgrow.io/kstartup",
-    "conditions": [
-      {
-        "target_detail": "(예비)창업자, 기창업자, 교육 수강 희망자",
         "exclude": ""
       }
     ],
@@ -3690,72 +3657,6 @@
     "conditions": [
       {
         "target_detail": "만 45세 이하의 예비창업자 또는 창업기업\n- 예비창업자의 경우 스파크 주소로 사업자등록을 1개월 이내로 가능한 기업 \n- 창업기업의 경우 스파크 주소로 사업장  주소지를 1개월 이내로 이전 가능한 기업(본사가 아니여도 가능)",
-        "exclude": ""
-      }
-    ],
-    "documents": ""
-  },
-  {
-    "source": "kstartup",
-    "id": "kstartup-173424",
-    "sn": 173424,
-    "page": "startup/173424.html",
-    "series": "바이오 협력, 지금 시작하세요 – \"BioLink Starup Hub\"에서 필요한 기술을 찾고, 가진 기술을 연결하세요!",
-    "region": "전국",
-    "category": "기술개발(R&D)",
-    "name": "바이오 협력, 지금 시작하세요 – \"BioLink Starup Hub\"에서 필요한 기술을 찾고, 가진 기술을 연결하세요!",
-    "summary": "바이오 스타트업 간 기술 공유와 공동개발을 위한 연결 플랫폼\n'바이오링크 스타트업 허브'를 운영합니다.\n\n특정 기술을 찾는 기업과 그 기술을 가진 기업이 서로를 쉽게 발견하고, 연결되고,\n실제 협업으로 이루어질 수 있도록 도움을 드리고자 합니다!",
-    "dept": "(재)충북창조경제혁신센터",
-    "ministry": "공공기관",
-    "apply_start": "20250523",
-    "apply_end": "20261231",
-    "apply_type": "",
-    "apply_detail": "https://docs.google.com/forms/d/e/1FAIpQLSf2UarfyK_yS-arS5Pl-ayS0X5NuNVcEZaqYSZpcCoyLD6qVQ/viewform",
-    "support_type": "기술개발(R&D)",
-    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-    "amount_summary": "바이오 스타트업 간 기술 공유와 공동개발을 위한 연결 플랫폼\n'바이오링크 스타트업 허브'를 운영합니다.\n\n특정 기술을 찾는 기업과 그 기술을 가진 기업이 서로를 쉽게 발견하고, 연결되고,\n실제 협업으로 이루어질 수 있도록 도움을 드리고자 합니다!",
-    "support_detail": "바이오 스타트업 간 기술 공유와 공동개발을 위한 연결 플랫폼\n'바이오링크 스타트업 허브'를 운영합니다.\n\n특정 기술을 찾는 기업과 그 기술을 가진 기업이 서로를 쉽게 발견하고, 연결되고,\n실제 협업으로 이루어질 수 있도록 도움을 드리고자 합니다!",
-    "categories": "창업지원 K-Startup 기술개발(R&D) 전국",
-    "life_cycle": "청년 창업",
-    "contact": "(재)충북창조경제혁신센터",
-    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=173424",
-    "online_apply_url": "https://docs.google.com/forms/d/e/1FAIpQLSf2UarfyK_yS-arS5Pl-ayS0X5NuNVcEZaqYSZpcCoyLD6qVQ/viewform",
-    "conditions": [
-      {
-        "target_detail": "이런 기업이라면 꼭 참여해주세요!\n- 협업 가능한 기술을 보유하고 있는 기업\n- 해결하고 싶은 기술적 과제를 가진 기업\n- 새로운 파트너와의 공동 개발을 고민 중인 기업",
-        "exclude": ""
-      }
-    ],
-    "documents": ""
-  },
-  {
-    "source": "kstartup",
-    "id": "kstartup-171419",
-    "sn": 171419,
-    "page": "startup/171419.html",
-    "series": "Announcement on Application for Recommendations for the “Startup Korea Special Visa”",
-    "region": "전국",
-    "category": "인력",
-    "name": "[Startup Korea Special Visa] Announcement on Application for Recommendations for the “Startup Korea Special Visa”",
-    "summary": "We are pleased to announce that applications for recommendations for the \"Startup Korea Special Visa\" will be accepted on a rolling basis, and this visa will be issued upon the recommendation of the Ministry of SMEs and Startups (“MSS”), following an evaluation of the startup’s feasibility and innovativeness.",
-    "dept": "Minister of SMEs and Startups",
-    "ministry": "공공기관",
-    "apply_start": "20241203",
-    "apply_end": "20271231",
-    "apply_type": "",
-    "apply_detail": "https://airtable.com/appkd63wQDUOCZTXj/pagfG6KRvMhurBowl/form",
-    "support_type": "인력",
-    "target_summary": "창업 청소년,대학생,일반인,대학,연구기관,일반기업,1인 창조기업 예비창업자,1년미만,2년미만,3년미만,5년미만,7년미만,10년미만",
-    "amount_summary": "We are pleased to announce that applications for recommendations for the \"Startup Korea Special Visa\" will be accepted on a rolling basis, and this visa will be issued upon the recommendation of the Ministry of SMEs and Startups (“MSS”), following an evaluation of the startup’s feasibility and innovativeness.",
-    "support_detail": "We are pleased to announce that applications for recommendations for the \"Startup Korea Special Visa\" will be accepted on a rolling basis, and this visa will be issued upon the recommendation of the Ministry of SMEs and Startups (“MSS”), following an evaluation of the startup’s feasibility and innovativeness.",
-    "categories": "창업지원 K-Startup 인력 전국",
-    "life_cycle": "청년 창업",
-    "contact": "Minister of SMEs and Startups",
-    "url": "https://www.k-startup.go.kr/web/contents/bizpbanc-ongoing.do?schM=view&pbancSn=171419",
-    "online_apply_url": "https://airtable.com/appkd63wQDUOCZTXj/pagfG6KRvMhurBowl/form",
-    "conditions": [
-      {
-        "target_detail": "Representative of a (prospective) startup who is not a Korean national and The (prospective) startup must meet the eligibility criteria outlined in the Support for Small and Medium Enterprise Establishment Act.\n\n* Reference to the Announcement",
         "exclude": ""
       }
     ],
