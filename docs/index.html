@@ -310,7 +310,7 @@
       <input type="text" id="globalSearch" placeholder="찾는 지원금을 검색하세요">
     </div>
     <nav class="header-nav">
-      <a href="list.html">전체 목록</a><a href="기관/index.html">기관별 지원금</a>
+      <a href="list.html">전체 목록</a><a href="startup/index.html">창업지원 공고</a><a href="기관/index.html">기관별 지원금</a>
       <a href="calendar.html">신청 캘린더</a>
     </nav>
   </div>
@@ -606,7 +606,7 @@
         </p>
       </div>
       <div class="footer-links">
-        <a href="list.html">전체 목록</a><a href="기관/index.html">기관별 지원금</a>
+        <a href="list.html">전체 목록</a><a href="startup/index.html">창업지원 공고</a><a href="기관/index.html">기관별 지원금</a>
         <a href="calendar.html">신청 캘린더</a>
         <a href="privacy.html">개인정보처리방침</a>
       </div>
@@ -759,7 +759,7 @@ function showFinderResults(results) {
   grid.innerHTML = results.length ? results.map(item => {
     const slug = String(item.name || '').trim().replace(/[^\w\s가-힣]/g,'-').replace(/[\s_]+/g,'-').replace(/^-+|-+$/g,'');
     const amount = String(item.amount_summary || '').slice(0, 22);
-    return `<a href="jiwon/${slug}.html" class="finder-result-card">
+    return `<a href="${item.page || 'jiwon/' + slug + '.html'}" class="finder-result-card">
       <div class="finder-result-name">${item.name || ''}</div>
       <div class="finder-result-dept">${item.dept || ''}</div>
       ${amount ? `<div class="finder-result-amount">${amount}</div>` : ''}
@@ -832,7 +832,7 @@ function renderHomeCard(item) {
   const slug = slugify(item.name || item.id || '');
   const amount = String(item.amount_summary || '').slice(0, 28);
   const summary = String(item.summary || '').slice(0, 70);
-  return `<a href="jiwon/${slug}.html" class="jiwon-card">
+  return `<a href="${item.page || 'jiwon/' + slug + '.html'}" class="jiwon-card">
   <div class="card-top">
     <div class="card-badges">${srcBadge}</div>
     <span class="badge-dday ${cls}">${label}</span>

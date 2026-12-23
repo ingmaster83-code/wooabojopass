@@ -28,6 +28,8 @@ jobs:
         with:
           path: data/
           key: bojopass-data-v2-${{ runner.os }}-${{ hashFiles('scripts/fetch_data.py') }}
+          # 스크립트를 고쳐 키가 바뀌어도 누적해 둔 상세 데이터(data/detail)는 이어받는다
+          restore-keys: bojopass-data-v2-${{ runner.os }}-
 
       - name: 한글 폰트 설치
         run: sudo apt-get install -y fonts-noto-cjk

@@ -318,7 +318,7 @@
         <p class="footer-desc">정부지원금 및 복지혜택 정보를 쉽고 빠르게.<br>매일 새벽 최신 정보로 자동 업데이트됩니다.</p>
       </div>
       <div class="footer-links">
-        <a href="list.html">전체 목록</a><a href="기관/index.html">기관별 지원금</a>
+        <a href="list.html">전체 목록</a><a href="startup/index.html">창업지원 공고</a><a href="기관/index.html">기관별 지원금</a>
         <a href="calendar.html">신청 캘린더</a>
         <a href="privacy.html">개인정보처리방침</a>
       </div>
@@ -471,7 +471,7 @@ function renderCard(item) {
   const srcBadge = SRC_BADGES[item.source] || SRC_BADGES.local;
   const amount   = String(item.amount_summary || '').slice(0, 28);
   const summary  = String(item.summary || '').slice(0, 70);
-  return `<a href="jiwon/${item.slug}.html" class="jiwon-card">
+  return `<a href="${item.page || 'jiwon/' + item.slug + '.html'}" class="jiwon-card">
   <div class="card-top">
     <div class="card-badges">${srcBadge}</div>
     <span class="badge-dday ${item.dday_class}">${item.dday_label}</span>

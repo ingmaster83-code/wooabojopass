@@ -380,7 +380,7 @@
       <input type="text" id="globalSearch" placeholder="찾는 지원금을 검색하세요">
     </div>
     <nav class="header-nav">
-      <a href="list.html">전체 목록</a><a href="기관/index.html">기관별 지원금</a>
+      <a href="list.html">전체 목록</a><a href="startup/index.html">창업지원 공고</a><a href="기관/index.html">기관별 지원금</a>
       <a href="calendar.html" style="color:var(--primary);">신청 캘린더</a>
     </nav>
   </div>
@@ -476,7 +476,7 @@
         <p class="footer-desc">정부지원금 및 복지혜택 정보를 쉽고 빠르게.<br>매일 새벽 최신 정보로 자동 업데이트됩니다.</p>
       </div>
       <div class="footer-links">
-        <a href="list.html">전체 목록</a><a href="기관/index.html">기관별 지원금</a>
+        <a href="list.html">전체 목록</a><a href="startup/index.html">창업지원 공고</a><a href="기관/index.html">기관별 지원금</a>
         <a href="calendar.html">신청 캘린더</a>
         <a href="privacy.html">개인정보처리방침</a>
       </div>
@@ -689,7 +689,7 @@ function renderListItems(evs, filter) {
   document.getElementById('listItems').innerHTML = filtered.map(e => {
     const d = new Date(e.dateKey);
     const { cls, label } = calcDday(parseDate(e.item.apply_end));
-    return `<a href="jiwon/${e.item.slug}.html" class="this-month-item">
+    return `<a href="${e.item.page || 'jiwon/' + e.item.slug + '.html'}" class="this-month-item">
       <div class="this-month-item-date">
         <div class="day">${d.getDate()}</div>
         <div class="month">${MONTHS[d.getMonth()]}월</div>
@@ -723,7 +723,7 @@ function renderDeadlines() {
   document.getElementById('deadlineList').innerHTML = upcoming.length
     ? upcoming.map(({ item, end }) => {
         const { cls, label } = calcDday(end);
-        return `<a href="jiwon/${item.slug}.html" class="cal-deadline-item">
+        return `<a href="${item.page || 'jiwon/' + item.slug + '.html'}" class="cal-deadline-item">
           <span class="cal-deadline-dday ${cls}">${label}</span>
           <span class="cal-deadline-name">${(item.name||'').slice(0,18)}</span>
         </a>`;
@@ -765,7 +765,7 @@ function openDayModal(dateKey) {
     `${d.getMonth()+1}월 ${d.getDate()}일 일정 (${evs.length}건)`;
 
   document.getElementById('modalList').innerHTML = evs.map(e => `
-    <a href="jiwon/${e.item.slug}.html" class="day-modal-item">
+    <a href="${e.item.page || 'jiwon/' + e.item.slug + '.html'}" class="day-modal-item">
       <div class="day-modal-item-type ${e.type}">${TYPE_LABEL[e.type]}</div>
       <div class="day-modal-item-name">${e.item.name || ''}</div>
       <div class="day-modal-item-dept">${e.item.dept || ''}</div>

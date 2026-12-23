@@ -463,6 +463,8 @@ def generate_detail_pages(all_items):
     for item in all_items:
         if item.get("is_closed"):
             continue  # 마감 항목은 생성 스킵 (선택적)
+        if item.get("source") == "kstartup":
+            continue  # K-Startup 은 startup_pages.py 가 /startup/{공고번호}.html 로 만든다
 
         # 관련 지원금 (같은 대상자 중 랜덤 3개)
         related = []
@@ -698,7 +700,8 @@ def render_card(item, base_path=""):
   <div class="card-target">{summary}</div>
   <div class="card-btn card-btn--closed">마감된 지원금</div>
 </div>"""
-    return f"""<a href="{base_path}jiwon/{slug}.html" class="jiwon-card" data-tags="{tags}">
+    link = item.get("page") or f"jiwon/{slug}.html"
+    return f"""<a href="{base_path}{link}" class="jiwon-card" data-tags="{tags}">
   <div class="card-top">
     <div class="card-badges">
       <span class="badge {source_class}">{source_badge}</span>
@@ -735,7 +738,7 @@ def generate_sitemap(all_items):
     for f in FIELDS:
         urls.append(f'<url><loc>https://wooabojopass.wooahouse.com/분야/{f}.html</loc><changefreq>weekly</changefreq><priority>0.8</priority></url>')
     for item in all_items:
-        if not item.get("is_closed"):
+        if not item.get("is_closed") and item.get("source") != "kstartup":
             urls.append(f'<url><loc>https://wooabojopass.wooahouse.com/jiwon/{item["slug"]}.html</loc><lastmod>{today}</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>')
 
     xml = '<?xml version="1.0" encoding="UTF-8"?>\n'
@@ -790,6 +793,8 @@ def main():
     generate_field_pages(all_items)
     generate_sitemap(all_items)
     add_dept_pages.run(all_items)
+    import startup_pages
+    startup_pages.run(all_items)
 
     # ── docs/data/ 에 JSON 복사 (클라이언트 사이드 로드용)
     docs_data_dir = DOCS_DIR / "data"

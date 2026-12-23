@@ -82,7 +82,7 @@ def page(dept, items, sub, filters, sibling_links, back_link):
     rest = order(items)[MAX_CARDS:MAX_LIST + MAX_CARDS]
     extra = ""
     if rest:
-        lis = "".join(f'<li><a href="../jiwon/{x["slug"]}.html">{x["name"]}</a></li>' for x in rest)
+        lis = "".join(f'<li><a href="../{x.get("page") or "jiwon/" + x["slug"] + ".html"}">{x["name"]}</a></li>' for x in rest)
         extra += f'<div class="section"><h2 style="font-size:1.1rem;margin-bottom:10px;">{dept} 지원금 더 보기</h2><ul style="line-height:1.9;columns:2;">{lis}</ul></div>'
     if back_link or sibling_links:
         chips = "".join(f'<a href="{u}" style="padding:6px 12px;border:1px solid #E5E7EB;border-radius:999px;font-size:13px;text-decoration:none;color:#374151;">{t}</a>' for u, t in sibling_links)

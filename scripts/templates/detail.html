@@ -133,7 +133,7 @@
       <h2 class="info-card-title"><span class="info-card-title-icon">🔗</span>함께 보면 좋은 지원금</h2>
       <div class="related-grid">
         {% for r in item.related %}
-        <a href="{{ r.slug }}.html" class="related-card">
+        <a href="{{ '../' ~ r.page if r.page else r.slug ~ '.html' }}" class="related-card">
           <div class="related-card-title">{{ r.name }}</div>
           <div class="related-card-dept">{{ r.dept }}</div>
           {% if r.amount_summary %}<div style="margin-top:6px;font-size:13px;color:var(--primary);font-weight:600;">{{ r.amount_summary|truncate(20) }}</div>{% endif %}

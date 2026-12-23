@@ -6,6 +6,7 @@ fetch_data.py — 공공데이터 API 수집 스크립트
 
 import os
 import json
+import html
 import time
 import xml.etree.ElementTree as ET
 from pathlib import Path
@@ -429,39 +430,79 @@ def fetch_youth_list():
 
 # ══════════════════════════════════════════════════════════
 # 5. 창업진흥원 K-Startup 통합공고 조회서비스
-#    (30,000여 건 누적 이력 중 현재 모집중(rcrt_prgs_yn=Y)인 공고만 채택)
+#    (모집중은 kstartup.json, 마감된 3만여 건은 kstartup_past.json — 둘 다 startup/{sn}.html 페이지가 된다)
 # ══════════════════════════════════════════════════════════
 
 KSTARTUP_LIST_URL = "https://apis.data.go.kr/B552735/kisedKstartupService01/getAnnouncementInformation01"
 
+def _clean(v):
+    s = str(v or "")
+    s = html.unescape(html.unescape(s))
+    s = s.replace("\r\n", "\n").replace("\r", "\n")
+    return s.strip()
+
+
 def fetch_kstartup_list():
+    """(모집중 목록, 마감 목록, 끝까지 받았는지) 반환"""
     print("\n[K-Startup] 목록 수집 시작...")
-    all_items = []
+    open_items, past_items = [], []
+    seen = set()
     page = 1
     per_page = 100
+    complete = False
 
     while True:
         params = {"serviceKey": API_KEY, "page": page, "perPage": per_page, "returnType": "json"}
         data = get_json(KSTARTUP_LIST_URL, params)
         if data is None or "data" not in data:
-            print(f"  페이지 {page} 호출 실패, 중단 — {data}")
+            print(f"  페이지 {page} 호출 실패, 중단")
             break
 
         items = data.get("data", [])
         total = data.get("totalCount", 0)
-        print(f"  페이지 {page} — {len(items)}건 (전체 {total}건, 모집중만 채택)")
+        if page % 25 == 1:
+            print(f"  페이지 {page} — {len(items)}건 (전체 {total}건)")
 
         for it in items:
-            g = lambda k: (it.get(k) or "")
-            if g("rcrt_prgs_yn") != "Y":
+            g = lambda k: _clean(it.get(k))
+            sn = g("pbanc_sn")
+            if not sn.isdigit() or sn in seen or not g("biz_pbanc_nm"):
                 continue
-            apply_start = str(g("pbanc_rcpt_bgng_dt")).strip()
-            apply_end = str(g("pbanc_rcpt_end_dt")).strip()
+            seen.add(sn)
+            apply_start = g("pbanc_rcpt_bgng_dt")
+            apply_end = g("pbanc_rcpt_end_dt")
+            if g("rcrt_prgs_yn") != "Y":
+                past_items.append({
+                    "sn": int(sn),
+                    "name": g("biz_pbanc_nm"),
+                    "series": g("intg_pbanc_biz_nm"),
+                    "content": g("pbanc_ctnt"),
+                    "support_content": g("support_ctnt"),
+                    "agency": g("pbanc_ntrp_nm"),
+                    "inst": g("sprv_inst"),
+                    "dept": g("biz_prch_dprt_nm"),
+                    "category": g("supt_biz_clsfc"),
+                    "region": g("supt_regin"),
+                    "apply_start": apply_start,
+                    "apply_end": apply_end,
+                    "target": g("aply_trgt"),
+                    "years": g("biz_enyy"),
+                    "age": g("biz_trgt_age"),
+                    "target_detail": g("aply_trgt_ctnt"),
+                    "exclude": g("aply_excl_trgt_ctnt"),
+                    "url": g("detl_pg_url"),
+                })
+                continue
             target_detail = g("aply_trgt_ctnt")
             exclude = g("aply_excl_trgt_ctnt")
-            all_items.append({
+            open_items.append({
                 "source": "kstartup",
-                "id": "kstartup-" + str(g("pbanc_sn")),
+                "id": "kstartup-" + sn,
+                "sn": int(sn),
+                "page": f"startup/{sn}.html",
+                "series": g("intg_pbanc_biz_nm"),
+                "region": g("supt_regin"),
+                "category": g("supt_biz_clsfc"),
                 "name": g("biz_pbanc_nm"),
                 "summary": g("pbanc_ctnt"),
                 "dept": g("pbanc_ntrp_nm"),
@@ -483,13 +524,14 @@ def fetch_kstartup_list():
                 "documents": "",
             })
 
-        if page * per_page >= total or not items:
+        if not items or page * per_page >= total:
+            complete = True
             break
         page += 1
         time.sleep(0.2)
 
-    print(f"  ✓ K-Startup 목록 총 {len(all_items)}건 (모집중 공고만)")
-    return all_items
+    print(f"  ✓ K-Startup 모집중 {len(open_items)}건, 마감 {len(past_items)}건, 완주={complete}")
+    return open_items, past_items, complete
 
 
 # ══════════════════════════════════════════════════════════
@@ -559,9 +601,15 @@ def main():
     print(f"\n✓ youth.json 저장 완료 ({len(youth_list)}건)")
 
     # ── 5. K-Startup 창업지원사업 (목록 응답에 상세 포함)
-    kstartup_list = fetch_kstartup_list()
+    kstartup_list, kstartup_past, kstartup_complete = fetch_kstartup_list()
     save_json(DATA_DIR / "kstartup.json", kstartup_list)
     print(f"\n✓ kstartup.json 저장 완료 ({len(kstartup_list)}건)")
+    past_path = DATA_DIR / "kstartup_past.json"
+    if kstartup_complete and kstartup_past:
+        past_path.write_text(json.dumps(kstartup_past, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+        print(f"✓ kstartup_past.json 저장 완료 ({len(kstartup_past)}건)")
+    else:
+        print("  [경고] K-Startup 수집 미완료 — 지난 공고 목록은 갱신하지 않음")
 
     elapsed = (datetime.now() - start).seconds // 60
     print(f"\n=== 완료: 총 {elapsed}분 소요 ===")
